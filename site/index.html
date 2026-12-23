@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://abcstark.github.io/claude-skills/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="claude-skills. Solve it once. Skill it. Reuse it.">
+<meta property="og:image:alt" content="claude-skills: plan the trip, launch the project, sort the files.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="claude-skills: Claude Code skills from real problems">
 <meta name="twitter:description" content="Open-source Claude Code plugins built from real problems: a trip planner with a live demo, a launch kit for open-source projects, and a secure file organizer. One-line install.">
@@ -174,6 +174,7 @@ footer p { margin: 0; color: var(--muted); }
 .rules div { border-left: 4px solid var(--hot); padding-left: 1rem; }
 .rules p { margin: .25rem 0 0; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+.hero h1 { font-size: clamp(2.5rem, 8vw, 5.5rem); line-height: .95; }
 /* skills */
 .skills { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); }
 .skills .card { display: flex; flex-direction: column; gap: .75rem; }
@@ -232,11 +233,11 @@ footer p { margin: 0; color: var(--muted); }
   <section class="hero" id="top">
     <div class="wrap">
       <span class="kicker">Open source · Claude Code plugins · MIT</span>
-      <h1><span>Solve it once.</span><span class="hot">Skill it.</span><span class="cool">Reuse it.</span></h1>
+      <h1><span>Plan the trip.</span><span class="hot">Launch the project.</span><span class="cool">Sort the files.</span></h1>
       <div class="hero-grid">
         <div>
-          <p class="pitch">Claude Code skills that started as real problems, not hypotheticals.</p>
-          <p class="lede">Each one began as a long session fixing something real: a group trip, a product launch, a disaster of a Downloads folder. Then the lessons got written down so the next run gets it right the first time.</p>
+          <p class="pitch">Three Claude Code skills, each built while solving a real problem.</p>
+          <p class="lede">A trip planner my friends now ask me for, the kit I used to launch an open-source project, and a file organizer that keeps IDs in an encrypted vault. Free and open source.</p>
           <div class="cta">
             <a class="btn primary" href="https://github.com/abcSTARK/claude-skills">
               <svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -248,14 +249,12 @@ footer p { margin: 0; color: var(--muted); }
         <div>
           <div class="term" role="group" aria-label="Install in Claude Code">
             <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><b>claude code</b></div>
-<pre><code><span class="c"># 1. add the marketplace, once</span>
+<pre><code><span class="c"># add the marketplace, once</span>
 <span class="p">&gt;</span> /plugin marketplace add abcSTARK/claude-skills
-<span class="c"># 2. install the ones you want</span>
-<span class="p">&gt;</span> /plugin install travel-itinerary-builder@claude-skills
+<span class="c"># install a skill</span>
 <span class="p">&gt;</span> /plugin install launch-kit@claude-skills
-<span class="p">&gt;</span> /plugin install secure-file-organizer@claude-skills
-<span class="c"># 3. just ask</span>
-<span class="p">&gt;</span> plan our Lisbon trip from these bookings</code></pre>
+<span class="c"># call it by name, or just ask</span>
+<span class="p">&gt;</span> /launch-kit:launch-kit</code></pre>
           </div>
         </div>
       </div>
@@ -290,8 +289,8 @@ footer p { margin: 0; color: var(--muted); }
 <span class="p">&gt;</span> /plugin install secure-file-organizer@claude-skills</code></pre></div>
         </li>
         <li>
-          <h3>Start a new session and just ask</h3>
-          <p>No command to remember. Claude picks the right skill from what you ask. Type <code>/plugin</code> to see what's installed.</p>
+          <h3>Start a new session and use one</h3>
+          <p>Call a skill by its slash command, like <code>/launch-kit:launch-kit</code>, or just describe what you want and Claude picks the right one. Type <code>/plugin</code> to see what's installed.</p>
           <ul class="prompts">
             <li><b>travel-itinerary-builder</b>Plan our 5-day Lisbon and Porto trip from these bookings. Make something we can open on our phones, and a PDF for the group chat.</li>
             <li><b>launch-kit</b>We go public next week. Make this repo launch-ready: landing page, README, social images.</li>

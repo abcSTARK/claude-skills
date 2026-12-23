@@ -53,7 +53,7 @@ p em { font-style: normal; color: var(--done); }
 @media (max-aspect-ratio: 1/1) {
   body { padding: 8vw 7vw; border-bottom-width: 2.2vw; }
   .logo { font-size: 6vw; gap: 2vw; } .logo svg { width: 7.5vw; height: 7.5vw; } .logo span { display: none; }
-  h1 { font-size: 15vw; } p { font-size: 5.6vw; }
+  h1 { font-size: clamp(8vw, 60vw / var(--longest, 12), 15vw); } p { font-size: 5.6vw; }
 }
 /* avatar (small square): only the mark */
 @media (max-width: 600px) and (aspect-ratio: 1/1) {
@@ -72,5 +72,6 @@ p em { font-style: normal; color: var(--done); }
 <h1><b>{{HERO_LINE_1}}</b><b class="hot">{{HERO_LINE_2}}</b><b class="cool">{{HERO_LINE_3}}</b></h1>
 <p>{{PITCH_PLAIN}} <em>{{PITCH_PUNCH}}</em></p>
 <svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="6" style="fill:var(--ink)"/><rect x="7" y="7" width="14" height="14" rx="2.5" style="fill:var(--hot)"/></svg>
+<script>/* longest headline line, in characters: square/portrait cards size the headline to fit it */document.documentElement.style.setProperty("--longest", Math.max(...[...document.querySelectorAll("h1 b")].map((b) => b.textContent.length)));</script>
 </body>
 </html>
