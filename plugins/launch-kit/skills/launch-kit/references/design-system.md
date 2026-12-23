@@ -1,29 +1,31 @@
 # Design system
 
-The look: **warm paper, black ink, one hot colour, one cool colour.** Neo-brutalist — 2 px ink borders, hard offset shadows with no blur, a faint 32 px grid behind everything, a huge uppercase headline. It reads as confident and hand-made, survives screenshots and compression, and works in light and dark with the same rules.
+The template's structure is fixed (one bold headline in three coloured lines, a terminal install block, cards, rules, an honesty section) but its **look is a theme**: a palette plus a style, written by `scripts/theme.mjs` between `/* theme:start */` and `/* theme:end */`. Change the theme and the whole page and card change together.
+
+## Styles
+
+| Style | Shape and type | Fits |
+| --- | --- | --- |
+| `brutal` | 2 px ink borders, hard offset shadows, grid paper, 900-weight uppercase sans headline | Dev tools with energy, loud launches (Flockboard) |
+| `editorial` | Serif display, hairline borders, no shadows, sentence case, plain paper | Premium, calm, writing-heavy, personal collections |
+| `soft` | Rounded display font, 20 px radii, soft layered shadows, dotted paper | Consumer apps, friendly tools |
+| `terminal` | Monospace display, thin borders, accent-coloured offset shadows, scanlines | CLIs, infra, security, hacker tone |
+| `swiss` | 3 px rules, square corners, no shadows, tight bold sans | Design tools, minimal products |
+
+Presets pair a style with a palette: `ember` (brutal, orange + cobalt), `orchid` (brutal, magenta + mint), `lagoon` (soft, teal + raspberry), `citrus` (soft, lime + violet), `press` (editorial, crimson + navy), `midnight` (editorial, indigo + gold), `phosphor` (terminal, green + amber), `bauhaus` (swiss, red + blue). `random --seed N` and `"#hex" --style S` make new ones. Fonts are system stacks only (serif, rounded, mono, sans) — nothing to load.
 
 ## Tokens
 
-| Token | Light | Dark | Use |
-| --- | --- | --- | --- |
-| `--bg` | `#f3ede2` | `#120f0c` | Page (warm, never pure white/black) |
-| `--bg-grid` | `rgba(23,19,15,.06)` | `rgba(243,237,226,.05)` | The 32 px grid lines |
-| `--card` | `#fffaf1` | `#1d1915` | Raised surfaces |
-| `--ink` / `--line` | `#17130f` | `#f3ece0` | Text, borders, shadows |
-| `--muted` | `#5c5247` | `#b3a797` | Secondary text (≥ 4.5:1 on `--bg` and `--card`) |
-| `--hot` | `#e8400c` | `#ff6b3d` | Primary accent: CTA, kicker, hero line 2, numbers |
-| `--hot-ink` | `#fff7ef` | `#1a0d05` | Text on `--hot` |
-| `--cobalt` | `#2347e0` | `#8ea4ff` | Second accent: hero line 3, focus ring, links in diagrams |
-| `--done` | `#157a43` | `#45d98a` | Success states only |
-| `--code-bg` / `--code-ink` | `#17130f` / `#f3ede2` | `#000` / `#f3ece0` | Terminal blocks (dark in both themes) |
-| `--shadow` | `5px 5px 0 var(--line)` | same | Hard shadow on cards and the terminal |
+Colour (light and dark values generated, contrast-checked): `--bg` page, `--bg-grid` pattern ink, `--card` raised surface, `--ink`/`--line` text and borders, `--muted` secondary text (≥ 4.5:1), `--hot` main accent with `--hot-ink` on it (≥ 4.5:1), `--cobalt` second accent and focus ring (≥ 4.5:1 on `--bg`), `--done`, `--bad`, and the terminal set `--code-bg`, `--code-ink`, `--code-muted`, `--code-hot`.
 
-Fonts are the system stacks (`--sans`, `--mono`) — no web fonts, no layout shift, nothing to load.
+Shape and type: `--bw` border width, `--r`/`--r-sm`/`--r-lg` radii, `--shadow`, `--shadow-sm`, `--shadow-hover`, `--shadow-press`, `--lift` (button hover offset), `--display` headline font, `--display-weight`, `--case` (headline text-transform), `--track` (hero letter-spacing), `--pattern`/`--pattern-size` (background), `--sans`, `--mono`.
+
+**Any CSS you add uses these tokens**, never raw hex values or pixel radii; otherwise the next re-theme leaves your section behind.
 
 ## Type
 
-- **Hero h1**: `clamp(3rem, 12vw, 8.5rem)`, weight 900, uppercase, `letter-spacing: -.055em`, `line-height: .88`, three `<span>` lines (plain / `.hot` / `.cool`).
-- **Section h2**: `clamp(2rem, 6vw, 3.5rem)`, 900, uppercase, `-.03em`.
+- **Hero h1**: `clamp(3rem, 12vw, 8.5rem)`, `var(--display)` at `var(--display-weight)`, `text-transform: var(--case)`, `letter-spacing: var(--track)`, three `<span>` lines (plain / `.hot` / `.cool`).
+- **Section h2**: `clamp(2rem, 6vw, 3.5rem)`, same display font, weight and case as the hero.
 - **Kicker** above each h2: mono, 13 px, uppercase, `.12em` tracking, `--hot`. Facts, not slogans ("How it works", "Honesty corner", "Open source · CLI · v0.1").
 - **Pitch**: `clamp(1.25rem, 3vw, 1.75rem)`, 700. **Lede**: `clamp(1.125rem, 2.4vw, 1.375rem)`, `--muted`, max 40 rem.
 - Body 17 px / 1.6. Nothing under 12 px anywhere (the audit checks).
@@ -52,12 +54,8 @@ Layout: content in `.wrap` (max 68 rem, 1 rem side padding); sections padded `cl
 - Contrast: body and muted text ≥ 4.5:1; `--hot` is for large text, buttons with `--hot-ink`, and accents — check it if you change it.
 - Hide nav items on phones rather than wrapping them (`li:not(:last-child)` hidden under 40 rem keeps the GitHub link).
 
-## Rebrand recipe
+## Picking a theme with the user
 
-1. Pick the brand's one colour as `--hot`. Light theme: darken until `--hot-ink` (near white) on it is ≥ 4.5:1 and it is ≥ 3:1 on `--bg`. Dark theme: lighten until it is ≥ 3:1 on `#120f0c` and use a near-black `--hot-ink`.
-2. Pick `--cobalt` roughly opposite on the colour wheel (orange ↔ blue, green ↔ magenta, yellow ↔ violet) at similar lightness.
-3. Tint `--bg`/`--card` slightly toward the hot hue (warm brand → cream paper, cool brand → `#eef1f5`-ish paper); keep `--ink` near-black with the same tint.
-4. Change the same tokens in `og-card.html` (it uses the dark palette) and in the mark's SVG fills.
-5. Re-run `--check` and screenshot both themes.
+Different styles, not different hues, are what make pages feel different. When showing options, render 3–4 themes from different styles on the real content, side by side, light mode first, and say in one line what each feels like. Check the chosen one in dark mode too. A brand colour goes in as `"#hex"`; `theme.mjs` derives the light and dark accents, the complementary second accent and a tinted paper from it.
 
-Don't add a third accent, gradients on text, glassmorphism, rounded-everything or soft blurry shadows — that's the generic look this system exists to avoid.
+Whatever the theme: no third accent, no gradients on text, no glassmorphism. Those are the generic AI-landing-page tells this system exists to avoid.
