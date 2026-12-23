@@ -175,7 +175,9 @@ footer p { margin: 0; color: var(--muted); }
 .rules p { margin: .25rem 0 0; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
 .hero h1 { font-size: clamp(2.5rem, 8vw, 5.5rem); line-height: .95; }
+nav.top ul li.keep { display: list-item !important; }
 /* skills */
+.skills .tag { font: 700 .75rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .skills { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); }
 .skills .card { display: flex; flex-direction: column; gap: .75rem; }
 .skills img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; border: var(--bw) solid var(--line); border-radius: var(--r-sm); }
@@ -222,7 +224,7 @@ footer p { margin: 0; color: var(--muted); }
     <ul>
       <li><a href="#install">Install</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#travel">Live demo</a></li>
+      <li class="keep"><a href="trips/">Itineraries</a></li>
       <li><a href="#how">How they're made</a></li>
       <li><a href="https://github.com/abcSTARK/claude-skills">GitHub</a></li>
     </ul>
@@ -232,11 +234,11 @@ footer p { margin: 0; color: var(--muted); }
 <main id="main">
   <section class="hero" id="top">
     <div class="wrap">
-      <span class="kicker">Open source · Claude Code plugins · MIT</span>
+      <span class="kicker">A growing collection · Claude Code plugins · MIT</span>
       <h1><span>Plan the trip.</span><span class="hot">Launch the project.</span><span class="cool">Sort the files.</span></h1>
       <div class="hero-grid">
         <div>
-          <p class="pitch">Three Claude Code skills, each built while solving a real problem.</p>
+          <p class="pitch">Claude Code skills, each built while solving a real problem. More added as they earn it.</p>
           <p class="lede">A trip planner my friends now ask me for, the kit I used to launch an open-source project, and a file organizer that keeps IDs in an encrypted vault. Free and open source.</p>
           <div class="cta">
             <a class="btn primary" href="https://github.com/abcSTARK/claude-skills">
@@ -279,7 +281,7 @@ footer p { margin: 0; color: var(--muted); }
         </li>
         <li>
           <h3>Install the skills you want</h3>
-          <p>One line each. Install one, two or all three.</p>
+          <p>One line each. Install only the ones you want.</p>
           <div class="term" role="group" aria-label="Install the plugins"><div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><b>claude code</b></div>
 <pre><code><span class="c"># trip guides from your bookings</span>
 <span class="p">&gt;</span> /plugin install travel-itinerary-builder@claude-skills
@@ -310,23 +312,26 @@ footer p { margin: 0; color: var(--muted); }
   <section id="skills" aria-labelledby="skills-h">
     <div class="wrap">
       <span class="kicker">The skills</span>
-      <h2 id="skills-h">Three so far.</h2>
-      <p class="lede">Every one ships with its scripts, references and evals. Install one, or all three.</p>
+      <h2 id="skills-h">The collection so far.</h2>
+      <p class="lede">Each ships with its scripts, references and evals. New skills land here once they've been used for real.</p>
       <ul class="skills">
         <li class="card">
           <img src="travel-itinerary-builder-preview.jpg" width="1846" height="980" alt="The live trip guide on a phone, page 1 of the PDF summary with the route map, and a day page" loading="lazy">
+          <span class="tag">Skill 01</span>
           <h3><code>travel-itinerary-builder</code></h3>
           <p>Bookings and a wish-list in; out comes a phone-first trip guide with a real-coastline route map, Now/Next, day plans and vetted food picks, plus a PDF and WhatsApp-ready PNGs. Every place is checked for hours and ratings first.</p>
-          <p class="links"><a href="travel/">Live demo</a> · <a href="travel/summary.pdf">Sample PDF</a> · <a href="https://github.com/abcSTARK/claude-skills/tree/master/plugins/travel-itinerary-builder">Source</a></p>
+          <p class="links"><a href="trips/">Itineraries</a> · <a href="trips/thailand-26/">Live demo</a> · <a href="https://github.com/abcSTARK/claude-skills/tree/master/plugins/travel-itinerary-builder">Source</a></p>
         </li>
         <li class="card">
           <img src="launch-kit-preview.jpg" width="1846" height="770" alt="The Flockboard landing page on desktop and phone, its og:image, square post and avatar" loading="lazy">
+          <span class="tag">Skill 02</span>
           <h3><code>launch-kit</code></h3>
           <p>Turns a working project into a launch: this kind of landing page, social cards in eight sizes from one source, demo GIFs and MP4s from the real thing, a professional repo and launch copy where every claim names its run. This page was made with it.</p>
           <p class="links"><a href="https://flockboard.github.io/flockboard/">A site made with it</a> · <a href="https://github.com/abcSTARK/claude-skills/tree/master/plugins/launch-kit">Source</a></p>
         </li>
         <li class="card">
           <div class="vault" aria-hidden="true"><span>Downloads/</span><b>scan.1230606.pdf → Vault/IDs/</b><b>Unknown-3.pdf → Vault/Education/</b><i>Setup (1).dmg · checksum match · removed</i><i>Setup.dmg · kept</i></div>
+          <span class="tag">Skill 03</span>
           <h3><code>secure-file-organizer</code></h3>
           <p>Sorts a messy folder by what files actually are. It opens ambiguous files to find IDs and transcripts hiding behind names like <code>Unknown-3.pdf</code> and moves them into a macOS encrypted vault. It only deletes duplicates with a matching checksum.</p>
           <p class="links"><a href="https://github.com/abcSTARK/claude-skills/tree/master/plugins/secure-file-organizer">Source</a></p>
@@ -339,9 +344,9 @@ footer p { margin: 0; color: var(--muted); }
     <div class="wrap">
       <span class="kicker">Live demo · no install</span>
       <h2 id="travel-h">Open a trip on your phone.</h2>
-      <p class="lede">An 8-day, five-friend, four-base trip around Phuket, Krabi and Phi Phi, generated by <code>travel-itinerary-builder</code> from one <code>trip.json</code>. It's the example that ships with the skill. Try Explore, the day tabs and the SOS button.</p>
+      <p class="lede">An 8-day, five-friend, four-base trip around Phuket, Krabi and Phi Phi, generated by <code>travel-itinerary-builder</code> from one <code>trip.json</code>. A trip we actually took, and the example that ships with the skill. Try Explore, the day tabs and the SOS button. <a href="trips/">More itineraries</a>.</p>
       <div class="demo">
-        <a class="phone" href="travel/" aria-label="Open the live trip guide"><img src="travel-phone.png" width="390" height="844" alt="The trip guide on a phone: title, route map with numbered stops and ferry legs, and the bottom tab bar"></a>
+        <a class="phone" href="trips/thailand-26/" aria-label="Open the live trip guide"><img src="trips/thailand-26/phone.png" width="390" height="844" alt="The trip guide on a phone: title, route map with numbered stops and ferry legs, and the bottom tab bar"></a>
         <div>
           <div class="rules">
             <div><h3>Verified, not recalled</h3><p>Every place on your list is checked for hours on that weekday and its rating. Anything closed gets flagged or replaced.</p></div>
@@ -349,8 +354,8 @@ footer p { margin: 0; color: var(--muted); }
             <div><h3>Built for the street</h3><p>Readable in the sun, Now/Next during the trip, tap-to-map links, emergency numbers one tap away.</p></div>
           </div>
           <div class="cta">
-            <a class="btn primary" href="travel/">Open the live guide</a>
-            <a class="btn ghost" href="travel/summary.pdf">Download the PDF</a>
+            <a class="btn primary" href="trips/thailand-26/">Open the live guide</a>
+            <a class="btn ghost" href="trips/">All itineraries</a>
           </div>
           <p class="fine">Traveller names in the demo are placeholders. Hours, prices and rules were researched for November 2026 and can change.</p>
         </div>

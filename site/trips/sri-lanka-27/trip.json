@@ -1,0 +1,2885 @@
+{
+ "short_title": "Sri Lanka ’27",
+ "title_html": "Negombo, Mirissa <em>&amp;</em> Galle",
+ "dates_label": "5–10 Feb · Negombo, Mirissa, Galle",
+ "eyebrow": "South & west coast beaches · 5–10 February 2027 · 6 friends",
+ "dek": "Six friends, five nights, a slow pace. Three fly in from Bangalore and three from Delhi on 5 Feb; you all fly home on the evening of 10 Feb. One night in Negombo by the airport, two in Mirissa (Saturday party, whales), two in Unawatuna by Galle Fort. Only the whale boat needs an early alarm; every other day starts around 10, with a short core plan and a list of options to pick from.",
+ "travellers": [
+  "6 travellers",
+  "3 from Bangalore",
+  "3 from Delhi"
+ ],
+ "utc_offset_hours": 5.5,
+ "storage_key": "lk27",
+ "file_slug": "sri-lanka-27",
+ "map_region": "Sri Lanka",
+ "researched": "Researched November 2026",
+ "explore_note": "Your list, checked on Google Maps, plus our picks",
+ "live_url": "https://abcstark.github.io/claude-skills/trips/sri-lanka-27/",
+ "footer": "Draft plan, nothing booked yet. Fares are per person in economy, from Trip.com and Google Flights on 26 Nov 2026, and change daily. Sources: eta.gov.lk, Business Today, Google Flights, Trip.com, Lakpura (self-drive, van hire), Uber Sri Lanka, Wanderlog, Girl on a Zebra, The World's 50 Best, Mixmag Asia, Airbnb, Booking.com. Coastline © OpenStreetMap contributors.",
+ "map": {
+  "bbox": [
+   79.4,
+   5.62,
+   80.95,
+   7.38
+  ],
+  "land": "land.json",
+  "aria": "Route map along the south-west coast: airport and Negombo, Colombo, Unawatuna by Galle, Ahangama, Mirissa and Hiriketiya",
+  "points": {
+   "cmb": {
+    "lat": 7.18,
+    "lon": 79.884,
+    "label": "Airport (CMB)",
+    "dx": "12px",
+    "dy": "0%"
+   },
+   "unawatuna": {
+    "lat": 6.01,
+    "lon": 80.249,
+    "kind": "stop"
+   },
+   "mirissa": {
+    "lat": 5.946,
+    "lon": 80.458,
+    "kind": "stop"
+   },
+   "hiriketiya": {
+    "lat": 5.963,
+    "lon": 80.708,
+    "label": "Hiriketiya",
+    "dx": "-50%",
+    "dy": "80%"
+   },
+   "negombo": {
+    "lat": 7.215,
+    "lon": 79.838,
+    "kind": "stop"
+   },
+   "colombo": {
+    "lat": 6.927,
+    "lon": 79.845,
+    "kind": "stop"
+   },
+   "ahangama": {
+    "lat": 5.973,
+    "lon": 80.362,
+    "label": "Ahangama",
+    "dx": "-50%",
+    "dy": "80%"
+   },
+   "hikkaduwa": {
+    "lat": 6.139,
+    "lon": 80.101,
+    "label": "Hikkaduwa",
+    "dx": "calc(-100% - 10px)",
+    "dy": "-60%"
+   }
+  },
+  "stops": [
+   {
+    "point": "negombo",
+    "label": "Negombo",
+    "dates": "5",
+    "dx": "14px",
+    "dy": "-95%",
+    "dx_narrow": "14px",
+    "dy_narrow": "-95%"
+   },
+   {
+    "point": "mirissa",
+    "label": "Mirissa",
+    "dates": "6–7",
+    "dx": "-70%",
+    "dy": "90%",
+    "dx_narrow": "-30%",
+    "dy_narrow": "110%"
+   },
+   {
+    "point": "unawatuna",
+    "label": "Galle",
+    "dates": "8–9",
+    "dx": "calc(-100% - 14px)",
+    "dy": "10%"
+   },
+   {
+    "point": "colombo",
+    "label": "Colombo",
+    "dates": "10",
+    "dx": "14px",
+    "dy": "-70%",
+    "dx_narrow": "14px",
+    "dy_narrow": "-70%"
+   }
+  ],
+  "legs": [
+   {
+    "from": "cmb",
+    "to": "negombo",
+    "mode": "road",
+    "bend": 0
+   },
+   {
+    "from": "negombo",
+    "to": "colombo",
+    "mode": "road",
+    "bend": 6
+   },
+   {
+    "from": "colombo",
+    "to": "unawatuna",
+    "mode": "road",
+    "bend": 30
+   },
+   {
+    "from": "unawatuna",
+    "to": "mirissa",
+    "mode": "road",
+    "bend": 6
+   },
+   {
+    "from": "mirissa",
+    "to": "hiriketiya",
+    "mode": "road",
+    "bend": 6
+   }
+  ],
+  "texts": [
+   {
+    "text": "Laccadive Sea",
+    "lat": 6.45,
+    "lon": 79.7,
+    "kind": "sea"
+   },
+   {
+    "text": "Indian Ocean",
+    "lat": 5.78,
+    "lon": 79.95,
+    "kind": "sea"
+   },
+   {
+    "text": "SRI LANKA",
+    "lat": 6.85,
+    "lon": 80.55,
+    "kind": "region"
+   }
+  ],
+  "decor": [
+   {
+    "type": "plane",
+    "lat": 7.27,
+    "lon": 79.98
+   },
+   {
+    "type": "peaks",
+    "lat": 6.85,
+    "lon": 80.78,
+    "scale": 1.0
+   }
+  ]
+ },
+ "journey": {
+  "start": {
+   "title": "Land at Colombo airport (CMB)",
+   "sub": "Fri 5 · Bangalore three 12:25 · Delhi three 18:30",
+   "icon": "plane"
+  },
+  "stops": [
+   {
+    "name": "Negombo",
+    "short": "Negombo",
+    "stay": "Pick: Negombo Villa, ₹7.5k/night",
+    "dates": "Fri 5 Feb",
+    "nights": "1 night",
+    "map_query": "Negombo Beach",
+    "first_day": 1,
+    "url": "https://www.airbnb.co.in/rooms/25502005",
+    "beaches": "Negombo"
+   },
+   {
+    "name": "Mirissa",
+    "short": "Mirissa",
+    "stay": "Pick: Beachfront Villa, ₹18k for 2 nights",
+    "dates": "Sat 6 – Mon 8 Feb",
+    "nights": "2 nights",
+    "map_query": "Mirissa Beach",
+    "first_day": 2,
+    "url": "https://www.airbnb.co.in/rooms/1562043405438869214",
+    "beaches": "Mirissa, Secret, Turtle, Weligama, Kabalana, Hiriketiya, Dickwella, Blue Beach Island"
+   },
+   {
+    "name": "Galle",
+    "short": "Galle",
+    "stay": "Pick: Villa Red Rose, Unawatuna, ₹22k for 2 nights",
+    "dates": "Mon 8 – Wed 10 Feb",
+    "nights": "2 nights",
+    "map_query": "Galle Fort",
+    "first_day": 4,
+    "url": "https://www.airbnb.co.in/rooms/1201729398141685229",
+    "beaches": "Thalpe, Dalawella, Unawatuna, Jungle Beach, Hikkaduwa (night out)"
+   }
+  ],
+  "legs": [
+   {
+    "icon": "car",
+    "when": "Sat 6 · 10:30",
+    "what": "Van, Negombo → Mirissa on the expressways",
+    "duration": "~3 h"
+   },
+   {
+    "icon": "car",
+    "when": "Mon 8 · 12:30",
+    "what": "Van, Mirissa → Unawatuna, lunch stop in Ahangama",
+    "duration": "~1 h"
+   },
+   {
+    "icon": "car",
+    "when": "Wed 10 · 12:30",
+    "what": "Van, Unawatuna → Colombo late lunch → airport",
+    "duration": "~2.5 h + lunch"
+   }
+  ],
+  "end": {
+   "title": "Late lunch in Colombo, then fly home",
+   "sub": "Wed 10 · Delhi IndiGo 20:05 · Bangalore IndiGo 21:50",
+   "icon": "plane"
+  }
+ },
+ "areas": {
+  "negombo": "Negombo",
+  "mirissa": "Mirissa & Weligama",
+  "ahangama": "Ahangama",
+  "east": "Hiriketiya",
+  "galle": "Galle & Unawatuna",
+  "colombo": "Colombo"
+ },
+ "days": [
+  {
+   "date": "2027-02-05",
+   "label": "Fri 5 Feb",
+   "title": "Two arrivals, then Friday night in Negombo",
+   "sleep": "Negombo",
+   "area": "negombo",
+   "tip": "Negombo is 20 min from the airport. The Delhi flight lands at dusk, so you skip a 3-hour drive in the dark and still get a Friday night out.",
+   "rows": [
+    {
+     "time": "12:25",
+     "act": "Bangalore three land: IndiGo, BLR 10:45",
+     "loc": "Bandaranaike International Airport",
+     "who": "Bangalore three",
+     "note": "Direct flight, 1 h 40. About ₹15,100 one-way, or ~₹23,800 return with the 10 Feb flight home.",
+     "pdf": true
+    },
+    {
+     "time": "13:00",
+     "act": "Buy SIM cards, change cash, take a PickMe to Negombo",
+     "loc": "CMB arrivals hall",
+     "who": "Bangalore three",
+     "note": "Dialog or Mobitel counters are after customs. Buy a SIM for each of the Delhi three too, so all six are connected from the start."
+    },
+    {
+     "time": "14:00",
+     "act": "Check in, lunch, beach",
+     "loc": "Negombo Beach",
+     "who": "Bangalore three"
+    },
+    {
+     "time": "15:30",
+     "act": "Optional: lagoon & Dutch canal boat",
+     "loc": "Captain Fernando Negombo Boat Tours",
+     "who": "Bangalore three",
+     "note": "About 2 h through mangroves and fishing boats. 4.7 (219)."
+    },
+    {
+     "time": "18:00",
+     "act": "Sunset drinks at Sundown Rooftop Bar",
+     "loc": "Sundown Rooftop Bar Negombo",
+     "who": "Bangalore three",
+     "note": "4.6 (377). Delhi three join after landing."
+    },
+    {
+     "time": "18:30",
+     "act": "Delhi three land: IndiGo, DEL 14:50",
+     "loc": "Bandaranaike International Airport",
+     "who": "Delhi three",
+     "note": "Cheapest direct flight, 3 h 40. About ₹16,500 one-way, or ~₹30,800 return with the 10 Feb flight home. Take a PickMe straight to the stay.",
+     "pdf": true
+    },
+    {
+     "time": "20:30",
+     "act": "All six together: dinner at Lords",
+     "loc": "Lords Restaurant Negombo",
+     "note": "4.7 (2,292). TukTuk Wine & Dine (4.5, 1.9k) is the livelier option.",
+     "key": true
+    },
+    {
+     "time": "22:30",
+     "act": "Drinks at Rodeo Pub",
+     "loc": "Rodeo Pub Negombo",
+     "note": "Stay as late as you like: the van leaves at 10:30."
+    }
+   ],
+   "spots": [
+    "lords",
+    "sundown",
+    "tuktuk",
+    "rodeo",
+    "lagoon-boat"
+   ],
+   "options": [
+    {
+     "label": "Dinner",
+     "items": [
+      {
+       "name": "Lords Restaurant",
+       "time": "20:30",
+       "effort": "Cocktails + seafood",
+       "pick": true,
+       "note": "4.7 (2,292)",
+       "q": "Lords Restaurant Negombo"
+      },
+      {
+       "name": "TukTuk Wine & Dine",
+       "time": "20:30",
+       "effort": "Livelier",
+       "note": "4.5 (1,917)",
+       "q": "TukTuk Wine & Dine Negombo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "label": "Sat 6 Feb",
+   "title": "South to Mirissa for Saturday night",
+   "sleep": "Mirissa",
+   "area": "mirissa",
+   "tip": "A late van at 10:30 still gets you to Mirissa for lunch. Tonight is the big one, tomorrow starts slow.",
+   "rows": [
+    {
+     "time": "10:30",
+     "act": "Late breakfast, then van south to Mirissa",
+     "loc": "Mirissa Beach",
+     "note": "About 3 h on the expressways. Sleep in the van.",
+     "key": true
+    },
+    {
+     "time": "13:30",
+     "act": "Check in. Lunch at Nautica",
+     "loc": "Nautica Mirissa",
+     "note": "4.8 (500). Dewmini Roti Shop (4.7) is the cheaper option."
+    },
+    {
+     "time": "15:30",
+     "act": "Pool or beach at the villa; Secret Beach if you want a cove",
+     "loc": "Secret Beach Mirissa",
+     "note": "Optional: a calm cove 10 min away by tuk-tuk."
+    },
+    {
+     "time": "17:15",
+     "act": "Turtle Beach, then Coconut Tree Hill at sunset",
+     "loc": "Coconut Tree Hill Mirissa",
+     "note": "Next to each other. Watch the turtles from a distance.",
+     "key": true
+    },
+    {
+     "time": "19:30",
+     "act": "Dinner at Lava, on the beach",
+     "loc": "Lava Mirissa",
+     "note": "Seafood on the sand. 4.5 (2.8k)."
+    },
+    {
+     "time": "21:30",
+     "act": "Saturday party: The Doctor's House or the beach bars",
+     "loc": "The Doctor's House Madiha",
+     "note": "The Doctor's House holds parties on Saturdays. Check their Instagram for a 6 Feb event and buy tickets early. No event: Zouk, Petti Petti, then the beach bars.",
+     "key": true
+    }
+   ],
+   "options": [
+    {
+     "label": "Saturday night",
+     "items": [
+      {
+       "name": "The Doctor's House, Madiha",
+       "time": "Evening till late",
+       "effort": "15 min by tuk-tuk",
+       "price": "LKR 2,000–6,000 on ticketed nights",
+       "pick": true,
+       "note": "Your list says Saturday. Confirm the 6 Feb event on their Instagram.",
+       "q": "The Doctor's House Madiha"
+      },
+      {
+       "name": "Zouk, Petti Petti and the beach bars",
+       "time": "21:00 – late",
+       "effort": "Walk",
+       "price": "No cover",
+       "note": "The backup if there's no Doctor's House event.",
+       "q": "Zouk Mirissa"
+      }
+     ]
+    }
+   ],
+   "spots": [
+    "nautica",
+    "dewmini",
+    "secret-beach",
+    "turtle-beach",
+    "coconut-hill",
+    "lava",
+    "doctors-house",
+    "zouk",
+    "petti"
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "label": "Sun 7 Feb",
+   "title": "Slow Sunday, Hiriketiya sunset",
+   "sleep": "Mirissa",
+   "area": "east",
+   "tip": "Nothing before 10:30 after Saturday night. Hiriketiya is 50 min east and still lively on Sundays. Be back by 23:00: the whale boat is the one early start.",
+   "rows": [
+    {
+     "time": "10:30",
+     "act": "Sleep in. Brunch at Shady Lane or Petti Petti",
+     "loc": "Shady Lane Mirissa",
+     "note": "Shady Lane: garden café. Petti Petti: beachfront, 4.3."
+    },
+    {
+     "time": "12:00",
+     "act": "Pool, beach, nap",
+     "loc": "Mirissa Beach",
+     "note": "A real rest block. Book tomorrow's whale boat if you haven't."
+    },
+    {
+     "time": "15:00",
+     "act": "Van east to Hiriketiya",
+     "loc": "Hiriketiya Beach",
+     "note": "40 km, 50 min. Add Blue Beach Island (low tide only) or the Hummanaya blowhole if you feel like it: see the options.",
+     "key": true
+    },
+    {
+     "time": "16:00",
+     "act": "Coffee at Locos, swim and sunset in the bay",
+     "loc": "Hiriketiya Beach",
+     "note": "Locos (4.4) is a quick coffee stop. The bay is calm inside the horseshoe.",
+     "key": true
+    },
+    {
+     "time": "19:00",
+     "act": "Dinner at RAA or Bacuzzi",
+     "loc": "RAA Hiriketiya",
+     "note": "RAA: Sri Lankan curry, 4.6 (999). Bacuzzi: pizza, 4.8 (826)."
+    },
+    {
+     "time": "20:30",
+     "act": "Cocktails at Smoke & Bitters",
+     "loc": "Smoke and Bitters Hiriketiya",
+     "note": "Best Bar in Sri Lanka 2026, 4.6 (1.9k). Book a table. Dots Bay House next door if a Sunday session is on.",
+     "key": true
+    },
+    {
+     "time": "22:15",
+     "act": "Van back to Mirissa",
+     "loc": "Mirissa",
+     "note": "50 min. Bed by 23:00 for the whales."
+    }
+   ],
+   "options": [
+    {
+     "label": "Afternoon",
+     "items": [
+      {
+       "name": "Option 1: Hiriketiya (sunset, dinner, Smoke & Bitters)",
+       "time": "15:00 – 23:00",
+       "effort": "50 min east",
+       "note": "Everything on your Hiriketiya list in one evening.",
+       "q": "Hiriketiya Beach",
+       "pick": true
+      },
+      {
+       "name": "Option 2: Udawalawe elephant safari",
+       "time": "12:00 – 20:00",
+       "effort": "~2 h each way",
+       "note": "A long day in a jeep; you'd drop Hiriketiya. Afternoon jeeps run about 14:30–17:30. Book with Mirissa pickup.",
+       "q": "Udawalawe National Park Safari",
+       "price": "Klook ~US$58 pp"
+      },
+      {
+       "name": "Option 3: stay in Mirissa",
+       "time": "All day",
+       "effort": "Zero travel",
+       "note": "Pool, Parrot Rock at sunset, Freedom Beach Bar (4.7). Fine if Saturday was big.",
+       "q": "Freedom Beach Bar Mirissa"
+      }
+     ]
+    },
+    {
+     "label": "Add-ons on the Hiriketiya side",
+     "items": [
+      {
+       "name": "Blue Beach Island, Nilwella",
+       "time": "~15:30",
+       "effort": "20 min past Hiriketiya",
+       "note": "Wade across at low tide only. Check the tide that morning.",
+       "q": "Blue Beach Island Nilwella"
+      },
+      {
+       "name": "Hummanaya blowhole",
+       "time": "~15:30",
+       "effort": "1 h from Mirissa",
+       "note": "Sri Lanka's only blowhole, 4.2 (4k). Small fee.",
+       "q": "Hummanaya Blow Hole Kudawella"
+      },
+      {
+       "name": "Dickwella beach",
+       "time": "Sunset",
+       "effort": "Next to Hiriketiya",
+       "note": "Long quiet beach, 4.2.",
+       "q": "Dickwella Beach"
+      }
+     ]
+    },
+    {
+     "label": "Dinner",
+     "items": [
+      {
+       "name": "RAA",
+       "time": "19:00",
+       "effort": "Sri Lankan",
+       "note": "4.6 (999)",
+       "q": "RAA Hiriketiya",
+       "pick": true
+      },
+      {
+       "name": "Bacuzzi",
+       "time": "19:00",
+       "effort": "Pizza",
+       "note": "4.8 (826)",
+       "q": "Bacuzzi Hiriketiya"
+      },
+      {
+       "name": "La Playa",
+       "time": "19:00",
+       "effort": "Beach club",
+       "note": "4.1 (707), busy, mixed reviews",
+       "q": "La Playa Hiriketiya"
+      }
+     ]
+    }
+   ],
+   "spots": [
+    "shady-lane",
+    "locos",
+    "raa",
+    "bacuzzi",
+    "smoke-bitters",
+    "hiriketiya"
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "label": "Mon 8 Feb",
+   "title": "Blue whales, then west to Galle",
+   "sleep": "Unawatuna",
+   "area": "ahangama",
+   "tip": "The only early alarm of the trip. Ask the Mirissa host for a 12:00 checkout so you can shower after the boat.",
+   "rows": [
+    {
+     "time": "06:15",
+     "act": "Whale watching with WWC",
+     "loc": "Whale Watching Club Mirissa",
+     "note": "4.8 (1,329). Book direct, 2–3 days ahead. Backup: Klook shared boats ~US$24–68 (non-refundable). Seasick tablet 30 min before. Back around 11:00.",
+     "key": true
+    },
+    {
+     "time": "11:15",
+     "act": "Shower, pack, check out",
+     "loc": "Mirissa"
+    },
+    {
+     "time": "12:30",
+     "act": "Van west. Lunch stop in Ahangama",
+     "loc": "Kai Ahangama Rooftop Cafe and Bar",
+     "note": "20 min. Pick one: Kai rooftop (4.7), Marshmellow (4.7), Cactus (4.5) or Le Café (4.8). The rest of your Ahangama list is in the options.",
+     "key": true
+    },
+    {
+     "time": "15:00",
+     "act": "Check in at Unawatuna. Nap",
+     "loc": "Unawatuna Beach",
+     "note": "40 min on from Ahangama."
+    },
+    {
+     "time": "17:30",
+     "act": "Sunset on Unawatuna or Dalawella beach",
+     "loc": "Dalawella Beach",
+     "note": "5 min away. Wijaya Beach has sunset drinks with the turtles below."
+    },
+    {
+     "time": "19:30",
+     "act": "Easy dinner on Unawatuna beach",
+     "loc": "Unawatuna Beach",
+     "note": "Restaurants on the sand. Early night after the boat."
+    }
+   ],
+   "spots": [
+    "wwc",
+    "kai",
+    "marshmellow",
+    "cactus",
+    "unawatuna-beach",
+    "dalawella"
+   ],
+   "options": [
+    {
+     "label": "Ahangama lunch stop",
+     "items": [
+      {
+       "name": "Kai Ahangama rooftop",
+       "time": "13:00",
+       "effort": "Rooftop + pool",
+       "note": "4.7 (2,796)",
+       "q": "Kai Ahangama Rooftop Cafe and Bar",
+       "pick": true
+      },
+      {
+       "name": "Marshmellow Surf Café",
+       "time": "13:00",
+       "effort": "Busy, surfy",
+       "note": "4.7 (2,138)",
+       "q": "Marshmellow Surf Cafe Ahangama"
+      },
+      {
+       "name": "Cactus",
+       "time": "13:00",
+       "effort": "Breakfast all day",
+       "note": "4.5 (925)",
+       "q": "Cactus Ahangama"
+      },
+      {
+       "name": "Le Café French Bistro",
+       "time": "13:00",
+       "effort": "Quiet",
+       "note": "4.8 (588)",
+       "q": "Le Cafe French Bistro Ahangama"
+      },
+      {
+       "name": "Sundays Cafe",
+       "time": "13:00",
+       "effort": "Quieter",
+       "note": "4.9 (242)",
+       "q": "Sundays Cafe & Restaurant Ahangama"
+      }
+     ]
+    },
+    {
+     "label": "If you have energy on the drive",
+     "items": [
+      {
+       "name": "Ahangama Secret Beach",
+       "time": "14:00",
+       "effort": "Small quiet beach",
+       "note": "4.5 (246)",
+       "q": "Ahangama Secret Beach"
+      },
+      {
+       "name": "Thileni's / Hakuna Matata",
+       "time": "Sunset",
+       "effort": "Ahangama beach bars",
+       "note": "4.6 / 4.6. Means sunset in Ahangama, then 40 min to Unawatuna.",
+       "q": "Thileni's Ahangama"
+      },
+      {
+       "name": "Koggala Lake boat",
+       "time": "14:00 – 15:30",
+       "effort": "On the way",
+       "note": "4.9 (714). Or do it Tuesday morning.",
+       "q": "boat safari at Koggala lake No 07 Sammy's place"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "label": "Tue 9 Feb",
+   "title": "Free day in Galle: pick two or three",
+   "pdf_title": "Free day in Galle, pick 2–3",
+   "sleep": "Unawatuna",
+   "area": "galle",
+   "tip": "No set morning. Pick one thing before lunch, one after, Galle Fort for sunset, then choose your night: the Fort, Unawatuna or Hikkaduwa.",
+   "rows": [
+    {
+     "time": "10:00",
+     "act": "Slow breakfast near the stay",
+     "loc": "Unawatuna Beach"
+    },
+    {
+     "time": "11:30",
+     "act": "Pick one: Koggala boat, swing, surf or tea",
+     "loc": "Rasta Rope Swing Thalpe",
+     "note": "All within 30 min. See the options below, each with its map link."
+    },
+    {
+     "time": "13:30",
+     "act": "Lunch at Wijaya Beach, swim with the turtles",
+     "loc": "Wijaya Beach Hotel & Restaurant Dalawella",
+     "note": "Don't touch or feed the turtles. 4.3 (2.2k).",
+     "key": true
+    },
+    {
+     "time": "15:00",
+     "act": "Rest, or Jungle Beach for a swim and snorkel",
+     "loc": "Jungle Beach Unawatuna"
+    },
+    {
+     "time": "17:15",
+     "act": "Coffee at Kaffi, then sunset on the Fort ramparts",
+     "loc": "Galle Lighthouse",
+     "note": "Kaffi Galle Fort: 4.9 (432), quiet garden café. 15 min by tuk-tuk.",
+     "key": true
+    },
+    {
+     "time": "19:30",
+     "act": "Dinner in the Fort: Pedlar's Inn",
+     "loc": "Pedlar's Inn Cafe Galle Fort",
+     "note": "4.5. The Fort goes quiet by 22:00."
+    },
+    {
+     "time": "21:30",
+     "act": "Night out: Ropewalk, Unawatuna or Hikkaduwa",
+     "loc": "Hikkaduwa Beach",
+     "note": "Hikkaduwa is 20 km, 35 min. See the night options.",
+     "key": true
+    }
+   ],
+   "spots": [
+    "wijaya",
+    "kaffi",
+    "pedlars",
+    "ropewalk"
+   ],
+   "options": [
+    {
+     "label": "Late morning, pick one",
+     "items": [
+      {
+       "name": "Koggala Lake boat safari",
+       "time": "11:00 – 12:30",
+       "effort": "25 min away",
+       "note": "4.9 (714). Mangroves and Cinnamon Island.",
+       "q": "boat safari at Koggala lake No 07 Sammy's place",
+       "pick": true
+      },
+      {
+       "name": "Rasta Rope Swing, Thalpe",
+       "time": "11:30",
+       "effort": "15 min",
+       "note": "4.7 (249), small fee. Rock pools nearby.",
+       "q": "Rasta Rope Swing Thalpe"
+      },
+      {
+       "name": "Dalawella rope swing",
+       "time": "Any time",
+       "effort": "5 min",
+       "note": "The famous palm swing. Small fee.",
+       "q": "Dalawella Beach rope swing"
+      },
+      {
+       "name": "Surf lesson at Kabalana",
+       "time": "10:00 – 12:00",
+       "effort": "30 min",
+       "note": "Beginner break in Ahangama.",
+       "q": "Kabalana Beach Ahangama"
+      },
+      {
+       "name": "Handunugoda Tea Estate",
+       "time": "10:00 – 11:00",
+       "effort": "30 min",
+       "note": "4.4 (588). Free tour and tasting, 08:30–16:15.",
+       "q": "Handunugoda Tea Estate Ahangama"
+      }
+     ]
+    },
+    {
+     "label": "Last night out",
+     "items": [
+      {
+       "name": "Ropewalk + the Fort",
+       "time": "20:30 – 23:00",
+       "effort": "In the Fort",
+       "note": "Cocktails in the Galle Fort Hotel, 4.7. Calm and pretty.",
+       "q": "Ropewalk Galle Fort Hotel",
+       "pick": true
+      },
+      {
+       "name": "Unawatuna beach bars",
+       "time": "21:00 – late",
+       "effort": "Walk",
+       "note": "Bars on the sand by your stay. Easiest way home.",
+       "q": "Unawatuna Beach"
+      },
+      {
+       "name": "Hikkaduwa night out (Lumina, Mambo's)",
+       "time": "17:30 – late",
+       "effort": "20 km, 35 min by van",
+       "note": "Lumina Beach 4.8 (506). Mambo's 3.8 (691) and Funky De Bar 4.1 (594) are rough-and-ready party bars. Their big nights are Fri (Vibration) and Sat (Mambo's), so Tuesday may be quiet: check their Instagram first. Keep the van waiting and ride back as six.",
+       "q": "Mambo's Hikkaduwa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "label": "Wed 10 Feb",
+   "title": "Easy last morning, one lunch stop, fly home",
+   "area": "colombo",
+   "tip": "No sightseeing on the way: one long lunch in Colombo breaks the drive, and you're at the airport by 17:00.",
+   "rows": [
+    {
+     "time": "10:00",
+     "act": "Late breakfast, last swim",
+     "loc": "Dalawella Beach",
+     "note": "Dalawella swing if you missed it."
+    },
+    {
+     "time": "12:00",
+     "act": "Check out. Van north",
+     "loc": "Ministry of Crab Colombo",
+     "note": "~2 h on the Southern Expressway. Bags stay in the van.",
+     "key": true
+    },
+    {
+     "time": "14:30",
+     "act": "Late lunch in Colombo: Ministry of Crab, Gallery Café or Kumbuk",
+     "loc": "Ministry of Crab Colombo",
+     "note": "Crab = splurge, book. Gallery Café 4.4 in Bawa's old office. Cafe Kumbuk 4.6, leafy. Temples and Galle Face are in the options only if you have energy.",
+     "pdf": true
+    },
+    {
+     "time": "16:00",
+     "act": "Leave for the airport",
+     "loc": "Bandaranaike International Airport",
+     "note": "35 km, 45–60 min. Traffic builds after 17:00.",
+     "key": true
+    },
+    {
+     "time": "20:05",
+     "act": "Delhi three fly: IndiGo, lands 23:55",
+     "loc": "Bandaranaike International Airport",
+     "who": "Delhi three",
+     "pdf": true
+    },
+    {
+     "time": "21:50",
+     "act": "Bangalore three fly: IndiGo, lands 23:20",
+     "loc": "Bandaranaike International Airport",
+     "who": "Bangalore three",
+     "pdf": true
+    }
+   ],
+   "options": [
+    {
+     "label": "Lunch",
+     "items": [
+      {
+       "name": "Ministry of Crab",
+       "time": "14:30",
+       "effort": "Book · splurge",
+       "pick": true,
+       "note": "Asia's 50 Best",
+       "q": "Ministry of Crab Colombo"
+      },
+      {
+       "name": "The Gallery Café",
+       "time": "14:30",
+       "effort": "Aesthetic",
+       "note": "4.4 (3,055)",
+       "q": "The Gallery Cafe Paradise Road Colombo"
+      },
+      {
+       "name": "Cafe Kumbuk",
+       "time": "14:30",
+       "effort": "Leafy, mid-price",
+       "note": "4.6 (2,538)",
+       "q": "Cafe Kumbuk Colombo"
+      }
+     ]
+    },
+    {
+     "label": "Only if you have energy",
+     "items": [
+      {
+       "name": "Seema Malakaya + Gangaramaya",
+       "time": "30 min",
+       "effort": "Lake temple, 5 min apart",
+       "note": "4.5 / 4.6",
+       "q": "Seema Malakaya Temple Colombo"
+      },
+      {
+       "name": "Galle Face Green",
+       "time": "20 min",
+       "effort": "Seafront",
+       "note": "Street snacks on the promenade",
+       "q": "Galle Face Green Colombo"
+      },
+      {
+       "name": "Barefoot Garden Cafe",
+       "time": "30 min",
+       "effort": "Coffee",
+       "note": "4.5, shaded courtyard",
+       "q": "Barefoot Garden Cafe Colombo"
+      }
+     ]
+    }
+   ],
+   "spots": [
+    "ministry-crab",
+    "gallery-cafe",
+    "kumbuk"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "galle-fort",
+   "kind": "go",
+   "name": "Galle Fort ramparts & lighthouse",
+   "area": "galle",
+   "type": "Old Dutch fort",
+   "source": "pick",
+   "hours": "Open all day",
+   "what": "UNESCO walled town — walk the walls at sunset",
+   "day": "Day 5 sunset",
+   "q": "Galle Lighthouse"
+  },
+  {
+   "id": "unawatuna-beach",
+   "kind": "go",
+   "name": "Unawatuna Beach",
+   "area": "galle",
+   "type": "Beach",
+   "source": "pick",
+   "hours": "Open",
+   "what": "Sheltered bay, swimmable, restaurants on the sand",
+   "day": "Day 4 evening",
+   "q": "Unawatuna Beach"
+  },
+  {
+   "id": "jungle-beach",
+   "kind": "go",
+   "name": "Jungle Beach",
+   "area": "galle",
+   "type": "Calm cove",
+   "source": "pick",
+   "hours": "Daylight",
+   "what": "Calm, clear snorkelling cove below the Peace Pagoda",
+   "day": "Day 5 afternoon",
+   "q": "Jungle Beach Unawatuna"
+  },
+  {
+   "id": "pedlars",
+   "kind": "eat",
+   "name": "Pedlar's Inn Cafe",
+   "area": "galle",
+   "type": "Café",
+   "source": "pick",
+   "rating": "4.5",
+   "reviews": "~2,970",
+   "hours": "Daytime till late",
+   "what": "Galle Fort’s favourite café for breakfast and lunch",
+   "day": "Day 5 dinner",
+   "q": "Pedlar's Inn Cafe Galle Fort"
+  },
+  {
+   "id": "mirissa-beach",
+   "kind": "go",
+   "name": "Mirissa Beach bars",
+   "area": "mirissa",
+   "type": "Party beach",
+   "source": "list",
+   "hours": "Evenings till late",
+   "what": "Bar-to-bar on the sand; busiest Fri–Sat",
+   "day": "Day 2 night",
+   "q": "Mirissa Beach"
+  },
+  {
+   "id": "dewmini",
+   "kind": "eat",
+   "name": "Dewmini Roti Shop",
+   "area": "mirissa",
+   "type": "Sri Lankan",
+   "source": "pick",
+   "rating": "4.7",
+   "reviews": "3,091",
+   "hours": "Lunch & dinner",
+   "what": "Mirissa’s No. 1 on Wanderlog — seafood roti, curry",
+   "day": "Day 2 lunch",
+   "q": "Dewmini Roti Shop Mirissa"
+  },
+  {
+   "id": "shady-lane",
+   "kind": "eat",
+   "name": "Shady Lane",
+   "area": "mirissa",
+   "type": "Brunch café",
+   "source": "list",
+   "hours": "Breakfast & lunch",
+   "what": "Garden brunch, good coffee — the aesthetic breakfast",
+   "day": "Day 3 brunch",
+   "q": "Shady Lane Mirissa"
+  },
+  {
+   "id": "secret-beach",
+   "kind": "go",
+   "name": "Secret Beach",
+   "area": "mirissa",
+   "type": "Calm cove",
+   "source": "list",
+   "hours": "Daylight",
+   "what": "Quiet little cove, snorkel when it’s flat",
+   "day": "Day 2 afternoon, optional",
+   "q": "Secret Beach Mirissa"
+  },
+  {
+   "id": "coconut-hill",
+   "kind": "go",
+   "name": "Coconut Tree Hill",
+   "area": "mirissa",
+   "type": "Viewpoint",
+   "source": "list",
+   "hours": "Sunset",
+   "what": "Palm-covered headland — the Mirissa photo",
+   "day": "Day 2 sunset",
+   "q": "Coconut Tree Hill Mirissa"
+  },
+  {
+   "id": "whales",
+   "kind": "go",
+   "name": "Whale watching: Whale Watching Club (WWC)",
+   "area": "mirissa",
+   "type": "Boat tour",
+   "source": "pick",
+   "hours": "06:00–12:30",
+   "what": "Blue and sperm whales, Dec–Apr season",
+   "day": "Day 4 morning",
+   "q": "Whale Watching Club Mirissa",
+   "rating": "4.8",
+   "reviews": "1,329"
+  },
+  {
+   "id": "parrot-rock",
+   "kind": "go",
+   "name": "Parrot Rock",
+   "area": "mirissa",
+   "type": "Viewpoint",
+   "source": "pick",
+   "hours": "Low tide",
+   "what": "Rock islet you wade to at the end of Mirissa beach",
+   "day": "Any morning",
+   "q": "Parrot Rock Mirissa"
+  },
+  {
+   "id": "doctors-house",
+   "kind": "eat",
+   "name": "The Doctor's House",
+   "area": "east",
+   "type": "Party venue",
+   "source": "list",
+   "hours": "Event nights",
+   "what": "Big open-air parties, usually Wed and Sat. Check their Instagram",
+   "day": "Day 2 night (Sat)",
+   "q": "The Doctor's House Madiha"
+  },
+  {
+   "id": "hiriketiya",
+   "kind": "go",
+   "name": "Hiriketiya Bay",
+   "area": "east",
+   "type": "Beach",
+   "source": "list",
+   "hours": "Open",
+   "what": "Horseshoe surf bay with the coast’s coolest cafés",
+   "day": "Day 3 evening",
+   "q": "Hiriketiya Beach"
+  },
+  {
+   "id": "galle-face",
+   "kind": "go",
+   "name": "Galle Face Green",
+   "area": "colombo",
+   "type": "Promenade",
+   "source": "pick",
+   "hours": "Evenings best",
+   "what": "Sea-front sunset and street food in Colombo",
+   "day": "Day 6, if energy",
+   "q": "Galle Face Green Colombo"
+  },
+  {
+   "id": "ministry-crab",
+   "kind": "eat",
+   "name": "Ministry of Crab",
+   "area": "colombo",
+   "type": "Seafood (splurge)",
+   "source": "pick",
+   "hours": "Lunch & dinner",
+   "what": "Colombo’s famous crab place in the Old Dutch Hospital",
+   "day": "Day 6 lunch",
+   "q": "Ministry of Crab Colombo"
+  },
+  {
+   "id": "lords",
+   "kind": "eat",
+   "name": "Lords Restaurant",
+   "area": "negombo",
+   "type": "Sri Lankan & cocktails",
+   "source": "pick",
+   "rating": "4.7",
+   "reviews": "2,292",
+   "hours": "Lunch & dinner",
+   "what": "Negombo's top-rated place for dinner and drinks",
+   "day": "Day 1 dinner",
+   "q": "Lords Restaurant Negombo"
+  },
+  {
+   "id": "rodeo",
+   "kind": "eat",
+   "name": "Rodeo Pub",
+   "area": "negombo",
+   "type": "Bar",
+   "source": "pick",
+   "hours": "Evenings",
+   "what": "Beach-road bar since 1996, with music",
+   "day": "Day 1 night",
+   "q": "Rodeo Pub Negombo"
+  },
+  {
+   "id": "negombo-beach",
+   "kind": "go",
+   "name": "Negombo Beach",
+   "area": "negombo",
+   "type": "Beach",
+   "source": "pick",
+   "hours": "Open",
+   "what": "Wide town beach, the place for your first afternoon",
+   "day": "Day 1",
+   "q": "Negombo Beach"
+  },
+  {
+   "id": "kabalana",
+   "kind": "go",
+   "name": "Kabalana Beach",
+   "area": "ahangama",
+   "type": "Surf",
+   "source": "list",
+   "hours": "Morning best",
+   "what": "Beginner beach break with cheap lessons",
+   "day": "Day 5 morning option",
+   "q": "Kabalana Beach Ahangama"
+  },
+  {
+   "id": "uncles",
+   "kind": "eat",
+   "name": "Hotel de Uncles",
+   "area": "ahangama",
+   "type": "Café",
+   "source": "list",
+   "rating": "4.7",
+   "reviews": "279",
+   "hours": "Breakfast & lunch",
+   "what": "Ahangama café-culture favourite",
+   "day": "Day 4 option",
+   "q": "Hotel de Uncles Ahangama"
+  },
+  {
+   "id": "cactus",
+   "kind": "eat",
+   "name": "Cactus",
+   "area": "ahangama",
+   "type": "Café & restaurant",
+   "source": "list",
+   "rating": "4.5",
+   "reviews": "925",
+   "hours": "All day",
+   "what": "Busy all-day spot on the main road",
+   "day": "Day 4 lunch option",
+   "q": "Cactus Ahangama"
+  },
+  {
+   "id": "thilenis",
+   "kind": "eat",
+   "name": "Thileni's",
+   "area": "ahangama",
+   "type": "Seafood & sunset bar",
+   "source": "list",
+   "hours": "Sunset",
+   "what": "Sunset drinks on Ahangama beach",
+   "day": "Day 4 option",
+   "q": "Thileni's Ahangama",
+   "rating": "4.6",
+   "reviews": "1,197"
+  },
+  {
+   "id": "dots-bay",
+   "kind": "eat",
+   "name": "Dots Bay House",
+   "area": "east",
+   "type": "Restaurant & bar",
+   "source": "list",
+   "hours": "All day",
+   "what": "Weekend parties and Saturday open mic. You are there Sunday",
+   "day": "Day 3 night",
+   "q": "Dots Bay House Hiriketiya"
+  },
+  {
+   "id": "smoke-bitters",
+   "kind": "eat",
+   "name": "Smoke & Bitters",
+   "area": "east",
+   "type": "Cocktail bar",
+   "source": "list",
+   "hours": "Evenings",
+   "what": "Best Bar in Sri Lanka 2026 (World's 50 Best Bars)",
+   "day": "Day 3 night",
+   "q": "Smoke and Bitters Hiriketiya",
+   "rating": "4.6",
+   "reviews": "1,893"
+  },
+  {
+   "id": "dalawella",
+   "kind": "go",
+   "name": "Dalawella rope swing",
+   "area": "galle",
+   "type": "Photo spot",
+   "source": "pick",
+   "hours": "Morning",
+   "what": "Palm swing over the water, 5 min from Unawatuna",
+   "day": "Day 4 sunset, Day 6 morning",
+   "q": "Dalawella Beach rope swing"
+  },
+  {
+   "id": "marshmellow",
+   "kind": "eat",
+   "name": "Marshmellow Surf Café",
+   "area": "ahangama",
+   "type": "Café",
+   "source": "list",
+   "rating": "4.7",
+   "reviews": "2,138",
+   "hours": "Check Google",
+   "what": "Ahangama's busiest café: smoothie bowls, coffee, surfers",
+   "day": "Day 4 lunch option",
+   "q": "Marshmellow Surf Cafe Ahangama"
+  },
+  {
+   "id": "sundays",
+   "kind": "eat",
+   "name": "Sundays Cafe & Restaurant",
+   "area": "ahangama",
+   "type": "Café",
+   "source": "list",
+   "rating": "4.9",
+   "reviews": "242",
+   "hours": "Check Google",
+   "what": "Highest-rated café on your list, a little inland",
+   "day": "Day 4 lunch option",
+   "q": "Sundays Cafe & Restaurant Ahangama"
+  },
+  {
+   "id": "le-cafe",
+   "kind": "eat",
+   "name": "Le Café French Bistro",
+   "area": "ahangama",
+   "type": "French bistro",
+   "source": "list",
+   "rating": "4.8",
+   "reviews": "588",
+   "hours": "Check Google",
+   "what": "Quiet French lunch spot, never hectic",
+   "day": "Day 4 lunch option",
+   "q": "Le Cafe French Bistro Ahangama"
+  },
+  {
+   "id": "hakuna",
+   "kind": "eat",
+   "name": "Hakuna Matata",
+   "area": "ahangama",
+   "type": "Restaurant & bar",
+   "source": "list",
+   "rating": "4.6",
+   "reviews": "820",
+   "hours": "Check Google",
+   "what": "Sunset drinks and dinner at Aranwala Junction",
+   "day": "Day 4 option",
+   "q": "Hakuna Matata Ahangama"
+  },
+  {
+   "id": "mermaid",
+   "kind": "eat",
+   "name": "Mermaid's Kitchen",
+   "area": "ahangama",
+   "type": "Restaurant",
+   "source": "list",
+   "rating": "4.6",
+   "reviews": "869",
+   "hours": "Check Google",
+   "what": "In Ahangama, not Mirissa. Dinner after sunset",
+   "day": "Not placed: Ahangama dinner if you stay late",
+   "q": "Mermaid's Kitchen Ahangama"
+  },
+  {
+   "id": "nautica",
+   "kind": "eat",
+   "name": "Nautica",
+   "area": "mirissa",
+   "type": "Restaurant",
+   "source": "list",
+   "rating": "4.8",
+   "reviews": "500",
+   "hours": "Check Google",
+   "what": "Top-rated restaurant on your Mirissa list",
+   "day": "Day 2 lunch",
+   "q": "Nautica Mirissa"
+  },
+  {
+   "id": "lava",
+   "kind": "eat",
+   "name": "Lava Mirissa",
+   "area": "mirissa",
+   "type": "Seafood on the beach",
+   "source": "list",
+   "rating": "4.5",
+   "reviews": "2,863",
+   "hours": "Check Google",
+   "what": "Beach Road seafood, tables on the sand",
+   "day": "Day 2 dinner",
+   "q": "Lava Mirissa"
+  },
+  {
+   "id": "zouk",
+   "kind": "eat",
+   "name": "Zouk Mirissa",
+   "area": "mirissa",
+   "type": "Restaurant & bar",
+   "source": "list",
+   "rating": "4.4",
+   "reviews": "2,448",
+   "hours": "Check Google",
+   "what": "Bar-restaurant at Zouk Junction",
+   "day": "Day 2 backup party",
+   "q": "Zouk Mirissa"
+  },
+  {
+   "id": "petti",
+   "kind": "eat",
+   "name": "Petti Petti",
+   "area": "mirissa",
+   "type": "Beach bar & food",
+   "source": "list",
+   "rating": "4.3",
+   "reviews": "2,868",
+   "hours": "Check Google",
+   "what": "Beachfront cocktails, live music some nights",
+   "day": "Day 3 brunch option",
+   "q": "Petti Petti Mirissa"
+  },
+  {
+   "id": "freedom",
+   "kind": "eat",
+   "name": "Freedom Beach Bar",
+   "area": "mirissa",
+   "type": "Beach bar",
+   "source": "list",
+   "rating": "4.7",
+   "reviews": "147",
+   "hours": "Check Google",
+   "what": "Small, chilled bar on a quiet stretch",
+   "day": "Day 3 option 3",
+   "q": "Freedom Beach Bar Mirissa"
+  },
+  {
+   "id": "turtle-beach",
+   "kind": "go",
+   "name": "Turtle Beach",
+   "area": "mirissa",
+   "type": "Beach",
+   "source": "list",
+   "rating": "4.0",
+   "reviews": "424",
+   "hours": "Check Google",
+   "what": "Turtles feed off the rocks below Coconut Tree Hill",
+   "day": "Day 2 before sunset",
+   "q": "Turtle Beach Mirissa"
+  },
+  {
+   "id": "raa",
+   "kind": "eat",
+   "name": "RAA",
+   "area": "east",
+   "type": "Sri Lankan",
+   "source": "list",
+   "rating": "4.6",
+   "reviews": "999",
+   "hours": "Check Google",
+   "what": "Sri Lankan rice & curry in Hiriketiya",
+   "day": "Day 3 dinner",
+   "q": "RAA Hiriketiya"
+  },
+  {
+   "id": "bacuzzi",
+   "kind": "eat",
+   "name": "Bacuzzi",
+   "area": "east",
+   "type": "Pizza",
+   "source": "list",
+   "rating": "4.8",
+   "reviews": "826",
+   "hours": "Check Google",
+   "what": "Wood-fired pizza, the highest-rated in Hiriketiya",
+   "day": "Day 3 dinner option",
+   "q": "Bacuzzi Hiriketiya"
+  },
+  {
+   "id": "la-playa",
+   "kind": "eat",
+   "name": "La Playa",
+   "area": "east",
+   "type": "Beach club",
+   "source": "list",
+   "rating": "4.1",
+   "reviews": "707",
+   "hours": "Check Google",
+   "what": "Pool beach club with pizza. Busy, mixed reviews",
+   "day": "Day 3 dinner option",
+   "q": "La Playa Hiriketiya"
+  },
+  {
+   "id": "hummanaya",
+   "kind": "go",
+   "name": "Hummanaya Blow Hole",
+   "area": "east",
+   "type": "Blowhole",
+   "source": "list",
+   "rating": "4.2",
+   "reviews": "4,054",
+   "hours": "Check Google",
+   "what": "Sri Lanka's only blowhole. Biggest spray when the sea is rough",
+   "day": "Day 3 add-on",
+   "q": "Hummanaya Blow Hole Kudawella"
+  },
+  {
+   "id": "blue-beach",
+   "kind": "go",
+   "name": "Blue Beach Island",
+   "area": "east",
+   "type": "Island beach",
+   "source": "list",
+   "hours": "Check Google",
+   "what": "Walk across to a tiny island at low tide (Nilwella)",
+   "day": "Day 3 add-on",
+   "q": "Blue Beach Island Nilwella"
+  },
+  {
+   "id": "dickwella",
+   "kind": "go",
+   "name": "Dickwella Beach",
+   "area": "east",
+   "type": "Beach",
+   "source": "list",
+   "rating": "4.2",
+   "reviews": "230",
+   "hours": "Check Google",
+   "what": "Long calm beach next to Hiriketiya",
+   "day": "Day 3 add-on",
+   "q": "Dickwella Beach"
+  },
+  {
+   "id": "wijaya",
+   "kind": "eat",
+   "name": "Wijaya Beach",
+   "area": "galle",
+   "type": "Beach restaurant",
+   "source": "list",
+   "rating": "4.3",
+   "reviews": "2,254",
+   "hours": "Check Google",
+   "what": "Lunch on the sand, then swim with the sea turtles off the reef",
+   "day": "Day 5 lunch",
+   "q": "Wijaya Beach Hotel & Restaurant Dalawella"
+  },
+  {
+   "id": "kai",
+   "kind": "eat",
+   "name": "Kai Ahangama",
+   "area": "ahangama",
+   "type": "Rooftop café & bar",
+   "source": "list",
+   "rating": "4.7",
+   "reviews": "2,796",
+   "hours": "Check Google",
+   "what": "Rooftop lunch and drinks on Galle Rd",
+   "day": "Day 4 lunch stop",
+   "q": "Kai Ahangama Rooftop Cafe and Bar"
+  },
+  {
+   "id": "ahangama-secret",
+   "kind": "go",
+   "name": "Ahangama Secret Beach",
+   "area": "ahangama",
+   "type": "Beach",
+   "source": "list",
+   "rating": "4.5",
+   "reviews": "246",
+   "hours": "Check Google",
+   "what": "Small, quiet beach off Matara Rd",
+   "day": "Day 4 option",
+   "q": "Ahangama Secret Beach"
+  },
+  {
+   "id": "after-surf",
+   "kind": "eat",
+   "name": "After Surf Cafe",
+   "area": "mirissa",
+   "type": "Café",
+   "source": "list",
+   "rating": "4.9",
+   "reviews": "2,590",
+   "hours": "Check Google",
+   "what": "Top-rated café in Weligama, the place to eat after a Weligama surf lesson",
+   "day": "Not placed: if you surf at Weligama",
+   "q": "After Surf cafe Weligama"
+  },
+  {
+   "id": "gems",
+   "kind": "go",
+   "name": "South Lanka Gems & Jewellery (Gem Museum)",
+   "area": "mirissa",
+   "type": "Gem museum & shop",
+   "source": "list",
+   "rating": "4.9",
+   "reviews": "120",
+   "hours": "Check Google",
+   "what": "Free gem museum. Only buy with a certificate",
+   "day": "Not placed: any free hour",
+   "q": "South Lanka Gems & Jewellery Gem Museum"
+  },
+  {
+   "id": "locos",
+   "kind": "eat",
+   "name": "Locos Hiriketiya",
+   "area": "east",
+   "type": "Coffee stop",
+   "source": "list",
+   "rating": "4.4",
+   "reviews": "598",
+   "hours": "Check Google",
+   "what": "Quick coffee on the Hiriketiya beach road",
+   "day": "Day 3, coffee on arrival",
+   "q": "Locos Hiriketiya"
+  },
+  {
+   "id": "rasta-swing",
+   "kind": "go",
+   "name": "Rasta Rope Swing, Thalpe",
+   "area": "galle",
+   "type": "Rope swing",
+   "source": "list",
+   "rating": "4.7",
+   "reviews": "249",
+   "hours": "Check Google",
+   "what": "Palm rope swing over the sea, on the way to Unawatuna",
+   "day": "Day 5 morning option",
+   "q": "Rasta Rope Swing Thalpe"
+  },
+  {
+   "id": "udawalawe",
+   "kind": "go",
+   "name": "Udawalawe National Park",
+   "area": "east",
+   "type": "Elephant safari",
+   "source": "list",
+   "rating": "4.7",
+   "reviews": "794",
+   "hours": "Check Google",
+   "what": "Jeep safari with wild elephant herds, ~2 h inland from Mirissa",
+   "day": "Day 3 option 2",
+   "q": "Udawalawe National Park Safari"
+  },
+  {
+   "id": "koggala-lake",
+   "kind": "go",
+   "name": "Koggala Lake boat safari (Sammy's)",
+   "area": "galle",
+   "type": "Lagoon boat trip",
+   "source": "pick",
+   "rating": "4.9",
+   "reviews": "714",
+   "hours": "Morning best",
+   "what": "Mangroves, Cinnamon Island and birds, about 1.5 h",
+   "day": "Day 5 morning pick",
+   "q": "boat safari at Koggala lake No 07 Sammy's place"
+  },
+  {
+   "id": "handunugoda",
+   "kind": "go",
+   "name": "Handunugoda Tea Estate",
+   "area": "galle",
+   "type": "Tea estate",
+   "source": "pick",
+   "rating": "4.4",
+   "reviews": "588",
+   "hours": "08:30–16:15, free",
+   "what": "Free tour and tasting of 'virgin white' tea",
+   "day": "Day 5 morning option",
+   "q": "Handunugoda Tea Estate Ahangama"
+  },
+  {
+   "id": "wwc",
+   "kind": "go",
+   "name": "Whale Watching Club (WWC)",
+   "area": "mirissa",
+   "type": "Whale boat",
+   "source": "list",
+   "rating": "4.8",
+   "reviews": "1,329",
+   "hours": "Check Google",
+   "what": "Mirissa operator with top reviews; book direct",
+   "day": "Day 4 06:15",
+   "q": "Whale Watching Club Mirissa"
+  },
+  {
+   "id": "sundown",
+   "kind": "eat",
+   "name": "Sundown Rooftop Bar",
+   "area": "negombo",
+   "type": "Rooftop bar",
+   "source": "pick",
+   "rating": "4.6",
+   "reviews": "377",
+   "hours": "Check Google",
+   "what": "Sunset drinks over Negombo beach",
+   "day": "Day 1 sunset",
+   "q": "Sundown Rooftop Bar Negombo"
+  },
+  {
+   "id": "tuktuk",
+   "kind": "eat",
+   "name": "TukTuk Wine & Dine",
+   "area": "negombo",
+   "type": "Restaurant & bar",
+   "source": "pick",
+   "rating": "4.5",
+   "reviews": "1,917",
+   "hours": "Check Google",
+   "what": "Fun night-out spot on the beach road",
+   "day": "Day 1 dinner option",
+   "q": "TukTuk Wine & Dine Negombo"
+  },
+  {
+   "id": "lagoon-boat",
+   "kind": "go",
+   "name": "Negombo lagoon & canal boat (Captain Fernando)",
+   "area": "negombo",
+   "type": "Boat tour",
+   "source": "pick",
+   "rating": "4.7",
+   "reviews": "219",
+   "hours": "Check Google",
+   "what": "Mangroves, fishing boats and the Dutch canal, ~2 h",
+   "day": "Day 1 afternoon (Bangalore three)",
+   "q": "Captain Fernando Negombo Boat Tours"
+  },
+  {
+   "id": "gangaramaya",
+   "kind": "go",
+   "name": "Gangaramaya Temple",
+   "area": "colombo",
+   "type": "Temple & museum",
+   "source": "pick",
+   "rating": "4.6",
+   "reviews": "14,292",
+   "hours": "Check Google",
+   "what": "Colombo's most eclectic temple, busy",
+   "day": "Day 6, if energy",
+   "q": "Gangarama Temple Colombo"
+  },
+  {
+   "id": "seema",
+   "kind": "go",
+   "name": "Seema Malakaya",
+   "area": "colombo",
+   "type": "Lake temple (Bawa)",
+   "source": "pick",
+   "rating": "4.5",
+   "reviews": "2,491",
+   "hours": "Check Google",
+   "what": "Calm Geoffrey Bawa temple on Beira Lake, 5 min walk from Gangaramaya — quieter",
+   "day": "Day 6, if energy",
+   "q": "Seema Malakaya Temple Colombo"
+  },
+  {
+   "id": "kumbuk",
+   "kind": "eat",
+   "name": "Cafe Kumbuk",
+   "area": "colombo",
+   "type": "Café",
+   "source": "pick",
+   "rating": "4.6",
+   "reviews": "2,538",
+   "hours": "Check Google",
+   "what": "Leafy, aesthetic brunch-lunch café",
+   "day": "Day 6 lunch option",
+   "q": "Cafe Kumbuk Colombo"
+  },
+  {
+   "id": "gallery-cafe",
+   "kind": "eat",
+   "name": "The Gallery Café (Paradise Road)",
+   "area": "colombo",
+   "type": "Restaurant",
+   "source": "pick",
+   "rating": "4.4",
+   "reviews": "3,055",
+   "hours": "Check Google",
+   "what": "Geoffrey Bawa's old office, now a beautiful restaurant",
+   "day": "Day 6 lunch option",
+   "q": "The Gallery Cafe Paradise Road Colombo"
+  },
+  {
+   "id": "barefoot",
+   "kind": "eat",
+   "name": "Barefoot Garden Cafe",
+   "area": "colombo",
+   "type": "Garden café",
+   "source": "pick",
+   "rating": "4.5",
+   "reviews": "1,252",
+   "hours": "Check Google",
+   "what": "Shaded courtyard café inside the Barefoot store",
+   "day": "Day 6, if energy",
+   "q": "Barefoot Garden Cafe Colombo"
+  },
+  {
+   "id": "peppermint",
+   "kind": "eat",
+   "name": "Peppermint Cafe",
+   "area": "colombo",
+   "type": "Café",
+   "source": "pick",
+   "rating": "4.4",
+   "reviews": "5,468",
+   "hours": "Check Google",
+   "what": "Pastel, floral, very Instagram",
+   "day": "Not placed",
+   "q": "Peppermint Cafe Colombo"
+  },
+  {
+   "id": "tiki",
+   "kind": "eat",
+   "name": "Tiki Bar, Shangri-La",
+   "area": "colombo",
+   "type": "Cocktail bar",
+   "source": "pick",
+   "rating": "5.0",
+   "reviews": "79",
+   "hours": "Check Google",
+   "what": "50+ arrack infusions — if anyone stays a night",
+   "day": "Not placed",
+   "q": "Tiki Bar Shangri-La Colombo"
+  },
+  {
+   "id": "kaffi",
+   "kind": "eat",
+   "name": "Kaffi Galle Fort",
+   "area": "galle",
+   "type": "Café",
+   "source": "pick",
+   "rating": "4.9",
+   "reviews": "432",
+   "hours": "Check Google",
+   "what": "Quiet Scandinavian-style café with a garden",
+   "day": "Day 5 before sunset",
+   "q": "Kaffi Galle Fort"
+  },
+  {
+   "id": "ropewalk",
+   "kind": "eat",
+   "name": "Ropewalk, Galle Fort Hotel",
+   "area": "galle",
+   "type": "Cocktail bar",
+   "source": "pick",
+   "rating": "4.7",
+   "reviews": "169",
+   "hours": "Check Google",
+   "what": "The Fort's best cocktails, hidden in a hotel courtyard",
+   "day": "Day 5 night pick",
+   "q": "Ropewalk Galle Fort Hotel"
+  },
+  {
+   "id": "lumina",
+   "kind": "eat",
+   "name": "Lumina Beach",
+   "area": "galle",
+   "type": "Beach bar & restaurant, Hikkaduwa",
+   "source": "pick",
+   "rating": "4.8",
+   "reviews": "506",
+   "hours": "Day–late",
+   "what": "Sunset drinks on Hikkaduwa beach before a night out",
+   "day": "Day 5 night option",
+   "q": "Lumina Beach Restaurant Bar Hikkaduwa"
+  },
+  {
+   "id": "mambos",
+   "kind": "eat",
+   "name": "Mambo's, Hikkaduwa",
+   "area": "galle",
+   "type": "Party bar",
+   "source": "pick",
+   "rating": "3.8",
+   "reviews": "691",
+   "hours": "Big night: Saturday",
+   "what": "Hikkaduwa's best-known beach party. Check Instagram for a Tue event",
+   "day": "Day 5 night option",
+   "q": "Mambo's Hikkaduwa"
+  },
+  {
+   "id": "funky",
+   "kind": "eat",
+   "name": "Funky De Bar, Hikkaduwa",
+   "area": "galle",
+   "type": "Beach bar",
+   "source": "pick",
+   "rating": "4.1",
+   "reviews": "594",
+   "hours": "Evenings",
+   "what": "Beach bar with music; parties on Thursdays",
+   "day": "Day 5 night option",
+   "q": "Funky De Bar Hikkaduwa"
+  }
+ ],
+ "events": [
+  {
+   "when": "Thu 4 Feb",
+   "name": "Independence Day",
+   "where": "Nationwide",
+   "note": "The day before you land — public holiday, so flights on the 4th–5th fill up. Book early."
+  },
+  {
+   "when": "5–10 Feb",
+   "name": "No poya (full-moon) day on your dates",
+   "where": "Nationwide",
+   "note": "Poya days ban alcohol sales; the next one is Navam Poya on 20 Feb, so bars are open all trip."
+  },
+  {
+   "when": "19–20 Feb",
+   "name": "Navam Maha Perahera (after you leave)",
+   "where": "Gangaramaya, Colombo",
+   "note": "Elephant parade — just outside your dates."
+  }
+ ],
+ "checked": [
+  {
+   "area": "Ahangama",
+   "item": "Kabalana surf",
+   "verdict": "Checked",
+   "finding": "Mon 12:30, lunch stop pick",
+   "where": "Mon 12:30, lunch stop pick"
+  },
+  {
+   "area": "Ahangama",
+   "item": "Marshmellow Surf Café · 4.7",
+   "verdict": "Checked",
+   "finding": "Mon lunch, option",
+   "where": "Mon lunch, option"
+  },
+  {
+   "area": "Ahangama",
+   "item": "Sundays · 4.9",
+   "verdict": "Checked",
+   "finding": "Mon lunch, option",
+   "where": "Mon lunch, option"
+  },
+  {
+   "area": "Ahangama",
+   "item": "Ahangama Secret Beach · 4.5",
+   "verdict": "Checked",
+   "finding": "Mon drive, optional",
+   "where": "Mon drive, optional"
+  },
+  {
+   "area": "Ahangama",
+   "item": "Kai Ahangama (rooftop/pool) · 4.7",
+   "verdict": "Checked",
+   "finding": "Mon 12:30 lunch stop (pick)",
+   "where": "Mon 12:30 lunch stop (pick)"
+  },
+  {
+   "area": "Ahangama",
+   "item": "Le Café French Bistro · 4.8",
+   "verdict": "Checked",
+   "finding": "Mon lunch, option",
+   "where": "Mon lunch, option"
+  },
+  {
+   "area": "Ahangama",
+   "item": "Thileni's · 4.6",
+   "verdict": "Checked",
+   "finding": "Mon drive, optional sunset",
+   "where": "Mon drive, optional sunset"
+  },
+  {
+   "area": "Ahangama",
+   "item": "Hakuna Matata · 4.6",
+   "verdict": "Checked",
+   "finding": "Mon drive, optional sunset",
+   "where": "Mon drive, optional sunset"
+  },
+  {
+   "area": "Ahangama",
+   "item": "Mermaid's Kitchen · 4.6",
+   "verdict": "Corrected",
+   "finding": "Not placed: Ahangama dinner",
+   "where": "Not placed: Ahangama dinner"
+  },
+  {
+   "area": "Ahangama",
+   "item": "Cactus · 4.5",
+   "verdict": "Checked",
+   "finding": "Mon lunch, option",
+   "where": "Mon lunch, option"
+  },
+  {
+   "area": "Ahangama",
+   "item": "After Surf Cafe, Weligama · 4.9",
+   "verdict": "Checked",
+   "finding": "Not placed: if surfing Weligama",
+   "where": "Not placed: if surfing Weligama"
+  },
+  {
+   "area": "Ahangama",
+   "item": "South Lanka Gems & Jewellery · 4.9",
+   "verdict": "Heads up",
+   "finding": "Any free hour. Buy only with a certificate",
+   "where": "Any free hour. Buy only with a certificate"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Nautica · 4.8",
+   "verdict": "Checked",
+   "finding": "Sat lunch",
+   "where": "Sat lunch"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Secret Beach",
+   "verdict": "Checked",
+   "finding": "Sat afternoon, optional",
+   "where": "Sat afternoon, optional"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Turtle Beach + Coconut Tree Hill",
+   "verdict": "Checked",
+   "finding": "Sat sunset",
+   "where": "Sat sunset"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Lava · 4.5",
+   "verdict": "Checked",
+   "finding": "Sat dinner",
+   "where": "Sat dinner"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Zouk · 4.4",
+   "verdict": "Checked",
+   "finding": "Sat drinks, backup party",
+   "where": "Sat drinks, backup party"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Doctor's House (Wed/Sat)",
+   "verdict": "Heads up",
+   "finding": "Sat night. You fly out Wed",
+   "where": "Sat night. You fly out Wed"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Freedom Beach Bar · 4.7",
+   "verdict": "Checked",
+   "finding": "Sun option 3",
+   "where": "Sun option 3"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Whale Watching Club (WWC) · 4.8",
+   "verdict": "Checked",
+   "finding": "Mon 06:15, booking pick",
+   "where": "Mon 06:15, booking pick"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Petti Petti · 4.3",
+   "verdict": "Checked",
+   "finding": "Sun brunch, option",
+   "where": "Sun brunch, option"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Shady Lane",
+   "verdict": "Checked",
+   "finding": "Sun brunch",
+   "where": "Sun brunch"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Udawalawe safari",
+   "verdict": "Checked",
+   "finding": "Sun, option 2",
+   "where": "Sun, option 2"
+  },
+  {
+   "area": "Mirissa",
+   "item": "Mamma Mia · Flying Fox · Abhaya",
+   "verdict": "Heads up",
+   "finding": "Stay options. Message the hosts",
+   "where": "Stay options. Message the hosts"
+  },
+  {
+   "area": "Hiriketiya",
+   "item": "Hummanaya blowhole · 4.2",
+   "verdict": "Checked",
+   "finding": "Sun add-on",
+   "where": "Sun add-on"
+  },
+  {
+   "area": "Hiriketiya",
+   "item": "Blue Beach Island",
+   "verdict": "Checked",
+   "finding": "Sun add-on, low tide only",
+   "where": "Sun add-on, low tide only"
+  },
+  {
+   "area": "Hiriketiya",
+   "item": "Locos · 4.4 (coffee)",
+   "verdict": "Checked",
+   "finding": "Sun, coffee on arrival",
+   "where": "Sun, coffee on arrival"
+  },
+  {
+   "area": "Hiriketiya",
+   "item": "Dickwella beach · 4.2",
+   "verdict": "Checked",
+   "finding": "Sun sunset",
+   "where": "Sun sunset"
+  },
+  {
+   "area": "Hiriketiya",
+   "item": "RAA · 4.6",
+   "verdict": "Checked",
+   "finding": "Sun dinner",
+   "where": "Sun dinner"
+  },
+  {
+   "area": "Hiriketiya",
+   "item": "Bacuzzi · 4.8",
+   "verdict": "Checked",
+   "finding": "Sun dinner, option",
+   "where": "Sun dinner, option"
+  },
+  {
+   "area": "Hiriketiya",
+   "item": "La Playa · 4.1",
+   "verdict": "Checked",
+   "finding": "Sun dinner, option",
+   "where": "Sun dinner, option"
+  },
+  {
+   "area": "Hiriketiya",
+   "item": "Smoke & Bitters · 4.6",
+   "verdict": "Checked",
+   "finding": "Sun 20:30",
+   "where": "Sun 20:30"
+  },
+  {
+   "area": "Hiriketiya",
+   "item": "Dots parties, secret jungle party",
+   "verdict": "Heads up",
+   "finding": "Weekends: you are there Sunday",
+   "where": "Weekends: you are there Sunday"
+  },
+  {
+   "area": "Hiriketiya",
+   "item": "Dhana's Curry Pot",
+   "verdict": "Heads up",
+   "finding": "Not on Google Maps. RAA instead",
+   "where": "Not on Google Maps. RAA instead"
+  },
+  {
+   "area": "Galle",
+   "item": "Rasta Rope Swing, Thalpe · 4.7",
+   "verdict": "Checked",
+   "finding": "Tue morning option",
+   "where": "Tue morning option"
+  },
+  {
+   "area": "Galle",
+   "item": "Wijaya, Dalawella turtles · 4.3",
+   "verdict": "Checked",
+   "finding": "Tue lunch",
+   "where": "Tue lunch"
+  },
+  {
+   "area": "Galle",
+   "item": "Unawatuna beach",
+   "verdict": "Checked",
+   "finding": "Mon + Tue nights",
+   "where": "Mon + Tue nights"
+  },
+  {
+   "area": "Galle",
+   "item": "Galle Fort",
+   "verdict": "Checked",
+   "finding": "Tue sunset + dinner",
+   "where": "Tue sunset + dinner"
+  },
+  {
+   "area": "Galle",
+   "item": "Dalawella rope swing",
+   "verdict": "Checked",
+   "finding": "Tue or Wed morning",
+   "where": "Tue or Wed morning"
+  },
+  {
+   "area": "Galle",
+   "item": "Stilt fishermen",
+   "verdict": "Corrected",
+   "finding": "Tue: Koggala Lake boat instead",
+   "where": "Tue: Koggala Lake boat instead"
+  },
+  {
+   "area": "Getting around",
+   "item": "Licence at the airport, ~₹600",
+   "verdict": "Checked",
+   "finding": "Info → Getting around",
+   "where": "Info → Getting around"
+  },
+  {
+   "area": "Getting around",
+   "item": "Flights",
+   "verdict": "Checked",
+   "finding": "IndiGo both ways",
+   "where": "IndiGo both ways"
+  },
+  {
+   "area": "Beaches",
+   "item": "Negombo beach strip",
+   "verdict": "Checked",
+   "finding": "Fri night · Rodeo Pub and the bars",
+   "where": "Fri night · Rodeo Pub and the bars"
+  },
+  {
+   "area": "Beaches",
+   "item": "Mirissa main beach",
+   "verdict": "Checked",
+   "finding": "Sat–Mon base · walk to the bars",
+   "where": "Sat–Mon base · walk to the bars"
+  },
+  {
+   "area": "Beaches",
+   "item": "Thalaramba / Madiha",
+   "verdict": "Checked",
+   "finding": "Quieter Mirissa sides · Madiha = Doctor's House",
+   "where": "Quieter Mirissa sides · Madiha = Doctor's House"
+  },
+  {
+   "area": "Beaches",
+   "item": "Secret Beach · Turtle Beach",
+   "verdict": "Checked",
+   "finding": "Sat · small coves near Mirissa",
+   "where": "Sat · small coves near Mirissa"
+  },
+  {
+   "area": "Beaches",
+   "item": "Weligama · Kabalana · Ahangama",
+   "verdict": "Checked",
+   "finding": "Mon lunch stop · Tue surf option",
+   "where": "Mon lunch stop · Tue surf option"
+  },
+  {
+   "area": "Beaches",
+   "item": "Hiriketiya · Dickwella",
+   "verdict": "Checked",
+   "finding": "Sun · horseshoe bay, calm inside",
+   "where": "Sun · horseshoe bay, calm inside"
+  },
+  {
+   "area": "Beaches",
+   "item": "Thalpe",
+   "verdict": "Checked",
+   "finding": "Tue morning · Rasta swing, rock pools",
+   "where": "Tue morning · Rasta swing, rock pools"
+  },
+  {
+   "area": "Beaches",
+   "item": "Dalawella",
+   "verdict": "Checked",
+   "finding": "Mon sunset + Tue lunch · Wijaya turtles, rope swing",
+   "where": "Mon sunset + Tue lunch · Wijaya turtles, rope swing"
+  },
+  {
+   "area": "Beaches",
+   "item": "Unawatuna · Jungle Beach",
+   "verdict": "Checked",
+   "finding": "Mon–Tue base · calm bay with bars, snorkel cove",
+   "where": "Mon–Tue base · calm bay with bars, snorkel cove"
+  },
+  {
+   "area": "Beaches",
+   "item": "Hikkaduwa · Lumina 4.8, Mambo's 3.8",
+   "verdict": "Added",
+   "finding": "Tue night option, 35 min from Unawatuna. Big nights Fri/Sat",
+   "where": "Tue night option, 35 min from Unawatuna. Big nights Fri/Sat"
+  },
+  {
+   "area": "Colombo & Negombo (new picks)",
+   "item": "Sundown Rooftop, Negombo · 4.6",
+   "verdict": "Checked",
+   "finding": "Fri sunset",
+   "where": "Fri sunset"
+  },
+  {
+   "area": "Colombo & Negombo (new picks)",
+   "item": "Lords · 4.7 / TukTuk · 4.5",
+   "verdict": "Checked",
+   "finding": "Fri dinner",
+   "where": "Fri dinner"
+  },
+  {
+   "area": "Colombo & Negombo (new picks)",
+   "item": "Lagoon boat, Captain Fernando · 4.7",
+   "verdict": "Checked",
+   "finding": "Fri, optional",
+   "where": "Fri, optional"
+  },
+  {
+   "area": "Colombo & Negombo (new picks)",
+   "item": "Gangaramaya · 4.6 + Seema Malakaya · 4.5",
+   "verdict": "Checked",
+   "finding": "Wed, only if energy",
+   "where": "Wed, only if energy"
+  },
+  {
+   "area": "Colombo & Negombo (new picks)",
+   "item": "Gallery Café · 4.4 / Kumbuk · 4.6",
+   "verdict": "Checked",
+   "finding": "Wed late lunch",
+   "where": "Wed late lunch"
+  },
+  {
+   "area": "Colombo & Negombo (new picks)",
+   "item": "Barefoot Garden Cafe · 4.5",
+   "verdict": "Checked",
+   "finding": "Wed, only if energy",
+   "where": "Wed, only if energy"
+  },
+  {
+   "area": "Colombo & Negombo (new picks)",
+   "item": "Kaffi Galle Fort · 4.9",
+   "verdict": "Checked",
+   "finding": "Tue before sunset",
+   "where": "Tue before sunset"
+  },
+  {
+   "area": "Colombo & Negombo (new picks)",
+   "item": "Ropewalk, Galle Fort · 4.7",
+   "verdict": "Checked",
+   "finding": "Tue night pick",
+   "where": "Tue night pick"
+  }
+ ],
+ "emergency": [
+  {
+   "name": "Police emergency",
+   "number": "119",
+   "note": "Any emergency"
+  },
+  {
+   "name": "Ambulance (Suwa Seriya)",
+   "number": "1990",
+   "note": "Free, nationwide"
+  },
+  {
+   "name": "Tourist hotline",
+   "number": "1912",
+   "note": "Sri Lanka Tourism, English"
+  },
+  {
+   "name": "Fire & rescue",
+   "number": "110",
+   "note": ""
+  }
+ ],
+ "emergency_link": {
+  "text": "Lost passport or serious trouble: High Commission of India, Colombo.",
+  "url": "https://www.hcicolombo.gov.in/",
+  "label": "hcicolombo.gov.in"
+ },
+ "know": [
+  {
+   "kicker": "Entry",
+   "title": "Free ETA — still required",
+   "items": [
+    [
+     "Apply online",
+     "Indians get a free 30-day tourist ETA (fee scrapped May 2026) but must still get it before flying, at eta.gov.lk."
+    ],
+    [
+     "Passport",
+     "Valid 6+ months, plus a return ticket."
+    ]
+   ]
+  },
+  {
+   "kicker": "Money",
+   "title": "Rupees, cash and cards",
+   "items": [
+    [
+     "Currency",
+     "Sri Lankan rupee (LKR). Indian rupees aren’t accepted day to day — exchange at the airport or use ATMs."
+    ],
+    [
+     "Cards",
+     "Cafés and hotels take cards; tuk-tuks, roti shops and beach bars want cash."
+    ]
+   ]
+  },
+  {
+   "kicker": "Getting around",
+   "title": "Self-drive or a van with a driver?",
+   "items": [
+    [
+     "Our pick",
+     "Van with a driver for the three long drives (Sat, Tue, Wed), plus PickMe or Uber tuk-tuks in town. The driver can take you home after the party nights."
+    ],
+    [
+     "Licence at the airport",
+     "As you found: a 24-hour DMT counter in arrivals issues a temporary licence. It costs about LKR 2,000 (≈₹600) and takes ~20 min. Bring your passport, ETA and full Indian licence. It covers cars, but not tuk-tuks. The fee may have gone up, so check it."
+    ],
+    [
+     "If you self-drive",
+     "Six people with bags means two cars, so two drivers each get a licence. Sri Lanka drives on the left, like India. The coast road is busy with buses, so don't drive after drinking."
+    ],
+    [
+     "Van cost",
+     "A large van with a driver costs about US$113 for a day, or ~US$406 for 5 days. That's ≈₹1,000–1,300 per person per day."
+    ]
+   ]
+  },
+  {
+   "kicker": "Sea & sun",
+   "title": "Swim where it’s calm",
+   "items": [
+    [
+     "Currents",
+     "Open beaches can rip even in Feb — swim at Jungle Beach, Secret Beach, Unawatuna bay or inner Hiriketiya, and where locals swim."
+    ],
+    [
+     "Sun",
+     "UV is brutal by 10:00. Reef-safe sunscreen, hats, water."
+    ]
+   ]
+  },
+  {
+   "kicker": "Where to stay",
+   "title": "Why these towns",
+   "items": [
+    [
+     "Negombo, 1 night",
+     "A beach town 20 min from the airport. It is not Colombo (that's an hour south). Friday night out, then a lazy 10:30 start."
+    ],
+    [
+     "Mirissa, 2 nights",
+     "The middle of everything: the whale harbour, Mirissa beach bars, 15 min to the Doctor's House parties, 20 min to Ahangama, 45 min to Hiriketiya. Book a beachfront villa so you can walk home."
+    ],
+    [
+     "Galle, 2 nights",
+     "Stay on the Unawatuna side: it's 10 min from Galle Fort, with Jungle Beach and the Wijaya turtles close by, plus beach bars at night and Hikkaduwa 35 min up the coast. Two nights give you one full free day with no packing. The Fort is prettier but quiet after dinner."
+    ],
+    [
+     "Cost",
+     "Our picks come to about ₹8,000 per person for all 5 nights (₹48k for six)."
+    ]
+   ]
+  },
+  {
+   "kicker": "Beaches",
+   "title": "Which beach to stay on, town by town",
+   "items": [
+    [
+     "Negombo",
+     "Stay on the beach strip (Lewis Place / Porutota Rd). Rodeo Pub and the bars are there, and it's 20 min to the airport."
+    ],
+    [
+     "Mirissa",
+     "Main Mirissa beach for the bars, walk home after the party. Thalaramba (west) is quieter. Madiha (east) is close to the Doctor's House and has surf."
+    ],
+    [
+     "Near Mirissa",
+     "Secret Beach and Turtle Beach are small coves 5–10 min away. Weligama (10 min) is the easy surf beach."
+    ],
+    [
+     "Ahangama",
+     "Kabalana (surf), Ahangama Secret Beach (quiet). Midigama next door is surf-only."
+    ],
+    [
+     "Galle",
+     "Unawatuna is a calm bay with bars. Dalawella, next door, has the rope swing and the Wijaya turtles, and is quieter. Thalpe has the Rasta swing and rock pools. Jungle Beach is a calm snorkel cove."
+    ],
+    [
+     "Hiriketiya",
+     "A small horseshoe bay, calm inside. Dickwella beach is next to it."
+    ],
+    [
+     "Our pick for the Galle night",
+     "Stay where Unawatuna meets Dalawella: you can walk to Wijaya and the swing, and it's 5 min by tuk-tuk to the Unawatuna bars."
+    ]
+   ]
+  },
+  {
+   "kicker": "Distances",
+   "title": "Van times from each base (approx)",
+   "items": [
+    [
+     "From Negombo",
+     "Airport (CMB) 10 km, 20 min; Colombo 37 km, 1 h; Mirissa 185 km, 3 h, expressway"
+    ],
+    [
+     "From Mirissa",
+     "Madiha · Doctor's House 6 km, 15 min; Weligama 8 km, 15 min; Ahangama · Kabalana 15 km, 25 min; Koggala Lake 22 km, 35 min; Hiriketiya 40 km, 50 min; Hummanaya blowhole 50 km, 1 h; Udawalawe ~110 km, 2–2.5 h; Unawatuna 35 km, 1 h"
+    ],
+    [
+     "From Unawatuna (Galle)",
+     "Dalawella 2 km, 5 min; Galle Fort 6 km, 15 min; Thalpe 7 km, 15 min; Colombo 125 km, 2 h; Airport (CMB) 155 km, 2.5 h"
+    ],
+    [
+     "From Colombo",
+     "Airport (CMB) 35 km, 45–60 min"
+    ]
+   ]
+  }
+ ],
+ "bookings": [
+  {
+   "title": "Flights: the cheapest trusted option",
+   "sub": "IndiGo both ways · per person, return",
+   "rows": [
+    {
+     "lead": "5 Feb",
+     "main": "Bangalore three: IndiGo 10:45 → 12:25",
+     "small": "Back 10 Feb IndiGo 21:50 → 23:20 · ~₹23,800 return",
+     "url": "https://www.google.com/travel/flights?q=Flights%20from%20BLR%20to%20CMB%20on%202027-02-05%20returning%202027-02-10",
+     "url_label": "Open on Google Flights"
+    },
+    {
+     "lead": "5 Feb",
+     "main": "Delhi three: IndiGo 14:50 → 18:30",
+     "small": "Back 10 Feb IndiGo 20:05 → 23:55 · ~₹30,800 return",
+     "url": "https://www.google.com/travel/flights?q=Flights%20from%20DEL%20to%20CMB%20on%202027-02-05%20returning%202027-02-10",
+     "url_label": "Open on Google Flights"
+    },
+    {
+     "lead": "Alt",
+     "main": "Delhi three, earlier arrival: SriLankan 05:15 → 08:50",
+     "small": "~₹38,600 return. Only worth it if you want Friday afternoon on the beach.",
+     "url": "https://www.srilankan.com/",
+     "url_label": "Check on SriLankan"
+    }
+   ]
+  },
+  {
+   "title": "Stays: options, nothing booked",
+   "sub": "For 6 people, 3+ bedrooms. Totals on Airbnb for your dates, checked 26 Nov",
+   "rows": [
+    {
+     "lead": "Negombo · 5 Feb",
+     "main": "Pick: Negombo Villa near Beach/Airport",
+     "small": "5 BR, sleeps 10 · 4.84 (94) · ₹7,471 for the night ≈ ₹1,250 each",
+     "url": "https://www.airbnb.co.in/rooms/25502005",
+     "url_label": "View on Airbnb"
+    },
+    {
+     "lead": "Negombo · alt",
+     "main": "Krishan Villa near Airport/Negombo",
+     "small": "3 BR · 4.81 from 937 reviews, the most-trusted · ₹5,168",
+     "url": "https://www.airbnb.co.in/rooms/11310668",
+     "url_label": "View on Airbnb"
+    },
+    {
+     "lead": "Mirissa · 6–8 Feb",
+     "main": "Pick: Mirissa Beachfront Villa (Turtles & Coral Reef)",
+     "small": "3 BR on the beach, walk to the bars · 4.89 (19) · ₹18,183 for 2 nights ≈ ₹3,050 each",
+     "url": "https://www.airbnb.co.in/rooms/1562043405438869214",
+     "url_label": "View on Airbnb"
+    },
+    {
+     "lead": "Mirissa · pool",
+     "main": "Spacious Villa • Pool • Beach, Madiha",
+     "small": "3 BR + pool · 4.88 (16) · ~₹27k for 2 nights · close to the Doctor's House",
+     "url": "https://www.airbnb.co.in/rooms/1491883872077982825",
+     "url_label": "View on Airbnb"
+    },
+    {
+     "lead": "Mirissa · most reviews",
+     "main": "TS2W See More Beach colonial villa, Madiha",
+     "small": "3 BR · 4.88 from 98 reviews · ~₹30k for 2 nights",
+     "url": "https://www.airbnb.co.in/rooms/12326556",
+     "url_label": "View on Airbnb"
+    },
+    {
+     "lead": "Mirissa · splurge",
+     "main": "Ceylon Luxury Villa, private pool",
+     "small": "4 BR, all AC · 4.77 (53) · ~₹44k for 2 nights",
+     "url": "https://www.airbnb.co.in/rooms/1422126296729812483",
+     "url_label": "View on Airbnb"
+    },
+    {
+     "lead": "Mirissa · your list",
+     "main": "Mamma Mia, Flying Fox, Abhaya Villas",
+     "small": "Google: 4.4 / 4.5 / 5.0. Not listed for 6 on our dates, so message the hosts for 3 rooms",
+     "map": "Mamma Mia Mirissa"
+    },
+    {
+     "lead": "Galle · 8–10 Feb",
+     "main": "Pick: Villa Red Rose, Unawatuna",
+     "small": "4 BR, near the beach bars, Jungle Beach and Wijaya · 4.85 (40) · ₹22,325 for 2 nights ≈ ₹3,700 each",
+     "url": "https://www.airbnb.co.in/rooms/1201729398141685229",
+     "url_label": "View on Airbnb"
+    },
+    {
+     "lead": "Galle · cheaper",
+     "main": "Villa Raffaello, Galle",
+     "small": "3 BR · 4.74 from 200 reviews · ~₹14.6k for 2 nights",
+     "url": "https://www.airbnb.co.in/rooms/10376242",
+     "url_label": "View on Airbnb"
+    },
+    {
+     "lead": "Galle · in the Fort",
+     "main": "Fort De 19 Villa",
+     "small": "3 rooms inside the old town · 4.73 (99) · ~₹29k for 2 nights. Quieter at night",
+     "url": "https://www.airbnb.co.in/rooms/1088959",
+     "url_label": "View on Airbnb"
+    },
+    {
+     "lead": "Galle · beach",
+     "main": "More Unawatuna & Dalawella beach stays",
+     "small": "Search Airbnb for 6 people on 9 Feb",
+     "url": "https://www.airbnb.co.in/s/Dalawella-Beach--Sri-Lanka/homes?checkin=2027-02-09&checkout=2027-02-10&adults=6&min_bedrooms=3",
+     "url_label": "Search on Airbnb"
+    }
+   ]
+  },
+  {
+   "title": "Tours & transport",
+   "sub": "Book 2–3 days ahead",
+   "rows": [
+    {
+     "lead": "8 Feb",
+     "main": "Whale Watching Club (WWC), Mirissa",
+     "small": "Your pick · 4.8 (1,329) · book direct 2–3 days ahead",
+     "map": "Whale Watching Club Mirissa"
+    },
+    {
+     "lead": "8 Feb · backup",
+     "main": "Klook: whale & dolphin watching, Mirissa",
+     "small": "Shared boats ~US$24–68 · 900+ bookings · non-refundable",
+     "url": "https://www.klook.com/activity/15323-whale-dolphin-watching-mirissa/",
+     "url_label": "View on Klook"
+    },
+    {
+     "lead": "8 Feb · option 2",
+     "main": "Klook: Udawalawe safari from Mirissa",
+     "small": "~US$58, 7+ h incl. transfer",
+     "url": "https://www.klook.com/en-US/destination/p50002063-mirissa/1-things-to-do/",
+     "url_label": "View on Klook"
+    },
+    {
+     "lead": "9 Feb",
+     "main": "Koggala Lake boat safari (Sammy's)",
+     "small": "4.9 (714) · ~1.5 h · pay on the spot",
+     "map": "boat safari at Koggala lake No 07 Sammy's place"
+    },
+    {
+     "lead": "5 Feb",
+     "main": "Negombo lagoon boat (Captain Fernando)",
+     "small": "4.7 (219) · ~2 h · optional, Bangalore three",
+     "map": "Captain Fernando Negombo Boat Tours"
+    },
+    {
+     "lead": "8 Feb",
+     "main": "Smoke & Bitters table",
+     "small": "Best Bar in Sri Lanka 2026",
+     "map": "Smoke and Bitters Hiriketiya"
+    },
+    {
+     "lead": "6, 9, 10 Feb",
+     "main": "Van with driver",
+     "small": "Negombo → Mirissa → Galle → Colombo → airport",
+     "url": "https://www.lakpura.com/products/chauffeur-driven-van-large-rental",
+     "url_label": "Get a quote on Lakpura"
+    }
+   ]
+  }
+ ],
+ "pdf": {
+  "facts": "5 nights · 3 bases · one early morning",
+  "stamp_title": "Lanka",
+  "stamp_note": "LKR · 2027",
+  "map_bbox": [
+   79.4,
+   5.66,
+   80.85,
+   7.36
+  ],
+  "day_page_titles": {
+   "0": "Days 1–4 · Negombo, Mirissa, Hiriketiya, whales",
+   "1": "Days 5–6 · Galle free day, Colombo lunch, home"
+  },
+  "transport": [
+   {
+    "when": "Fri 5",
+    "main": "Flights land 12:25 (BLR) · 18:30 (DEL)",
+    "small": "PickMe to Negombo"
+   },
+   {
+    "when": "Sat 6",
+    "main": "Van 10:30 · Negombo → Mirissa",
+    "small": "~3 h on the expressways"
+   },
+   {
+    "when": "Mon 8",
+    "main": "Van 12:30 · Mirissa → Unawatuna",
+    "small": "~1 h plus an Ahangama lunch"
+   },
+   {
+    "when": "Wed 10",
+    "main": "Van 12:00 · lunch in Colombo · airport 17:00",
+    "small": "DEL 20:05 · BLR 21:50"
+   }
+  ],
+  "handy": [
+   {
+    "when": "Sat night",
+    "name": "The Doctor's House, Madiha",
+    "note": "Check Instagram for a 6 Feb party",
+    "q": "The Doctor's House Madiha"
+   },
+   {
+    "when": "Sun night",
+    "name": "Smoke & Bitters",
+    "note": "Book a table",
+    "q": "Smoke and Bitters Hiriketiya"
+   },
+   {
+    "when": "Tue night option",
+    "name": "Hikkaduwa: Lumina, Mambo's",
+    "note": "35 min from Unawatuna; check for a party",
+    "q": "Mambo's Hikkaduwa"
+   }
+  ],
+  "map_max_height_mm": 96,
+  "stays_title": "Where to stay: options for 6, not booked (picks rechecked on Airbnb for the new nights; ~ = estimated from the old quote)",
+  "stays": [
+   {
+    "when": "Negombo",
+    "name": "Pick: Negombo Villa near Beach/Airport",
+    "small": "5 BR, sleeps 10 · 4.84 (94) · ₹7,471 for the night ≈ ₹1,250 each",
+    "url": "https://www.airbnb.co.in/rooms/25502005"
+   },
+   {
+    "when": "Negombo",
+    "name": "Alt: Krishan Villa near Airport/Negombo",
+    "small": "3 BR · 4.81 from 937 reviews, the most-trusted · ₹5,168",
+    "url": "https://www.airbnb.co.in/rooms/11310668"
+   },
+   {
+    "when": "Mirissa",
+    "name": "Pick: Mirissa Beachfront Villa (Turtles & Coral Reef)",
+    "small": "3 BR on the beach, walk to the bars · 4.89 (19) · ₹18,183 for 2 nights ≈ ₹3,050 each",
+    "url": "https://www.airbnb.co.in/rooms/1562043405438869214"
+   },
+   {
+    "when": "Mirissa",
+    "name": "Pool: Spacious Villa • Pool • Beach, Madiha",
+    "small": "3 BR + pool · 4.88 (16) · ~₹27k for 2 nights · close to the Doctor's House",
+    "url": "https://www.airbnb.co.in/rooms/1491883872077982825"
+   },
+   {
+    "when": "Mirissa",
+    "name": "Alt: TS2W See More Beach colonial villa, Madiha",
+    "small": "3 BR · 4.88 from 98 reviews · ~₹30k for 2 nights",
+    "url": "https://www.airbnb.co.in/rooms/12326556"
+   },
+   {
+    "when": "Mirissa",
+    "name": "Splurge: Ceylon Luxury Villa, private pool",
+    "small": "4 BR, all AC · 4.77 (53) · ~₹44k for 2 nights",
+    "url": "https://www.airbnb.co.in/rooms/1422126296729812483"
+   },
+   {
+    "when": "Galle",
+    "name": "Pick: Villa Red Rose, Unawatuna",
+    "small": "Unawatuna, walk to Dalawella · 4.85 (40) · ₹22,325 for 2 nights ≈ ₹3,700 each",
+    "url": "https://www.airbnb.co.in/rooms/1201729398141685229"
+   },
+   {
+    "when": "Galle",
+    "name": "Cheaper: Villa Raffaello, Galle",
+    "small": "3 BR · 4.74 from 200 reviews · ~₹14.6k for 2 nights",
+    "url": "https://www.airbnb.co.in/rooms/10376242"
+   },
+   {
+    "when": "Galle",
+    "name": "In the Fort: Fort De 19 Villa",
+    "small": "3 rooms inside the old town · 4.73 (99) · ~₹29k for 2 nights. Quieter at night",
+    "url": "https://www.airbnb.co.in/rooms/1088959"
+   },
+   {
+    "when": "Mirissa",
+    "name": "Your list: Mamma Mia · Flying Fox · Abhaya Villas",
+    "small": "Google 4.4 / 4.5 / 5.0. Message the hosts for 3 rooms",
+    "url": "https://www.google.com/maps/search/Mamma+Mia+Mirissa"
+   }
+  ],
+  "yourlist_title": "Every place on your list, and where it is in the plan",
+  "distances": [
+   {
+    "base": "Van distances · From Negombo",
+    "rows": [
+     [
+      "Airport (CMB)",
+      "10 km",
+      "20 min"
+     ],
+     [
+      "Colombo",
+      "37 km",
+      "1 h"
+     ],
+     [
+      "Mirissa",
+      "185 km",
+      "3 h, expressway"
+     ]
+    ]
+   },
+   {
+    "base": "Van distances · From Mirissa",
+    "rows": [
+     [
+      "Madiha · Doctor's House",
+      "6 km",
+      "15 min"
+     ],
+     [
+      "Weligama",
+      "8 km",
+      "15 min"
+     ],
+     [
+      "Ahangama · Kabalana",
+      "15 km",
+      "25 min"
+     ],
+     [
+      "Koggala Lake",
+      "22 km",
+      "35 min"
+     ],
+     [
+      "Hiriketiya",
+      "40 km",
+      "50 min"
+     ],
+     [
+      "Hummanaya blowhole",
+      "50 km",
+      "1 h"
+     ],
+     [
+      "Udawalawe",
+      "~110 km",
+      "2–2.5 h"
+     ],
+     [
+      "Unawatuna",
+      "35 km",
+      "1 h"
+     ]
+    ]
+   },
+   {
+    "base": "Van distances · From Unawatuna (Galle)",
+    "rows": [
+     [
+      "Dalawella",
+      "2 km",
+      "5 min"
+     ],
+     [
+      "Galle Fort",
+      "6 km",
+      "15 min"
+     ],
+     [
+      "Thalpe",
+      "7 km",
+      "15 min"
+     ],
+     [
+      "Hikkaduwa",
+      "20 km",
+      "35 min"
+     ],
+     [
+      "Ahangama",
+      "20 km",
+      "40 min"
+     ],
+     [
+      "Colombo",
+      "125 km",
+      "2 h"
+     ],
+     [
+      "Airport (CMB)",
+      "155 km",
+      "2.5 h"
+     ]
+    ]
+   },
+   {
+    "base": "Van distances · From Colombo",
+    "rows": [
+     [
+      "Airport (CMB)",
+      "35 km",
+      "45–60 min"
+     ]
+    ]
+   }
+  ],
+  "page2_areas": [
+   "Colombo & Negombo (new picks)",
+   "Getting around"
+  ],
+  "page2_title": "Van distances from each base, and the new picks"
+ },
+ "beaches": "Negombo · Mirissa · Secret Beach · Turtle Beach · Weligama · Kabalana (Ahangama) · Hiriketiya · Dickwella · Blue Beach Island · Thalpe · Dalawella · Unawatuna · Jungle Beach · Hikkaduwa (night out)"
+}
