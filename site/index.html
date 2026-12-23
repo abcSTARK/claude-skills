@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>claude-skills: Claude Code skills from real problems</title>
+<meta name="description" content="Open-source Claude Code plugins built from real problems: a trip planner with a live demo, a launch kit for open-source projects, and a secure file organizer.">
+<meta name="color-scheme" content="light dark">
+<!-- Social cards: og:image MUST be an absolute https URL, 1200x630. Render it with scripts/shoot.mjs from og-card.html. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="claude-skills">
+<meta property="og:title" content="claude-skills: Claude Code skills from real problems">
+<meta property="og:description" content="Open-source Claude Code plugins built from real problems: a trip planner with a live demo, a launch kit for open-source projects, and a secure file organizer.">
+<meta property="og:url" content="https://abcstark.github.io/claude-skills/">
+<meta property="og:image" content="https://abcstark.github.io/claude-skills/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="claude-skills. Solve it once. Skill it. Reuse it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="claude-skills: Claude Code skills from real problems">
+<meta name="twitter:description" content="Open-source Claude Code plugins built from real problems: a trip planner with a live demo, a launch kit for open-source projects, and a secure file organizer.">
+<meta name="twitter:image" content="https://abcstark.github.io/claude-skills/og.png">
+<!-- Template from the launch-kit skill. Theme: change --hot and --cobalt (both modes) per references/design-system.md. -->
+<style>
+:root {
+  --bg: #f3ede2;
+  --bg-grid: rgba(23, 19, 15, .06);
+  --card: #fffaf1;
+  --ink: #17130f;
+  --muted: #5c5247;
+  --line: #17130f;
+  --hot: #e8400c;
+  --hot-ink: #fff7ef;
+  --cobalt: #2347e0;
+  --done: #157a43;
+  --code-bg: #17130f;
+  --code-ink: #f3ede2;
+  --shadow: 5px 5px 0 var(--line);
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #120f0c;
+    --bg-grid: rgba(243, 237, 226, .05);
+    --card: #1d1915;
+    --ink: #f3ece0;
+    --muted: #b3a797;
+    --line: #f3ece0;
+    --hot: #ff6b3d;
+    --hot-ink: #1a0d05;
+    --cobalt: #8ea4ff;
+    --done: #45d98a;
+    --code-bg: #000;
+    --code-ink: #f3ece0;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--bg-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--bg-grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 var(--sans);
+}
+a { color: inherit; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--bg); padding: .5rem 1rem; z-index: 10; }
+.skip:focus { left: 8px; }
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 1rem; }
+section { padding: clamp(3rem, 8vw, 6rem) 0; }
+h1, h2, h3 { line-height: 1; letter-spacing: -.03em; margin: 0; }
+h2 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+h3 { font-size: 1.25rem; font-weight: 800; letter-spacing: -.01em; margin-bottom: .5rem; }
+.kicker {
+  display: inline-block;
+  font: 700 .8125rem/1 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: var(--hot);
+  margin-bottom: 1rem;
+}
+.lede { font-size: clamp(1.125rem, 2.4vw, 1.375rem); color: var(--muted); max-width: 40rem; margin: 0 0 2rem; }
+code { font-family: var(--mono); font-size: .9em; }
+p code, li code, td code { background: var(--card); border: 1px solid var(--bg-grid); padding: .05em .35em; border-radius: 4px; }
+
+/* nav */
+nav.top { display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 0; }
+.logo { font: 900 1.25rem/1 var(--sans); letter-spacing: -.04em; text-decoration: none; display: flex; align-items: center; gap: .5rem; }
+.logo svg { width: 28px; height: 28px; }
+nav.top ul { list-style: none; display: flex; gap: 1.25rem; margin: 0; padding: 0; font-weight: 600; font-size: .9375rem; }
+nav.top ul a { text-decoration: none; }
+nav.top ul a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+@media (max-width: 40rem) { nav.top ul li:not(:last-child) { display: none; } }
+
+/* hero */
+.hero { padding-top: clamp(2rem, 6vw, 4rem); }
+.hero h1 {
+  font-size: clamp(3rem, 12vw, 8.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -.055em;
+  line-height: .88;
+  margin-bottom: 1.5rem;
+}
+.hero h1 span { display: block; }
+.hero h1 .hot { color: var(--hot); }
+.hero h1 .cool { color: var(--cobalt); }
+.pitch { font-size: clamp(1.25rem, 3vw, 1.75rem); font-weight: 700; letter-spacing: -.02em; max-width: 36rem; margin: 0 0 2rem; line-height: 1.25; }
+.hero-grid > * { min-width: 0; }
+.hero-grid { display: grid; gap: 1.5rem; grid-template-columns: 1fr; align-items: start; }
+@media (min-width: 56rem) { .hero-grid { grid-template-columns: 1.2fr 1fr; } }
+.term {
+  background: var(--code-bg);
+  color: var(--code-ink);
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.term-bar { display: flex; gap: 6px; padding: .6rem .8rem; border-bottom: 1px solid rgba(255,255,255,.12); font: 600 .75rem/1 var(--mono); color: #a89c8c; align-items: center; }
+.term-bar i { width: 10px; height: 10px; border-radius: 50%; background: #4a4038; display: inline-block; }
+.term-bar i:first-child { background: var(--hot); }
+.term-bar b { margin-left: auto; font-weight: 600; }
+.term pre { margin: 0; padding: 1rem 1.1rem 1.2rem; font: 500 .9rem/1.7 var(--mono); overflow-x: auto; }
+.term .c { color: #8f8476; }
+.term .p { color: #ff8a5c; }
+.cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.btn {
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: .8rem 1.25rem;
+  font: 800 1rem/1 var(--sans);
+  text-decoration: none;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 var(--line);
+  transition: transform .12s, box-shadow .12s;
+}
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--line); }
+.btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--line); }
+.btn.primary { background: var(--hot); color: var(--hot-ink); }
+.btn.ghost { background: var(--card); color: var(--ink); }
+.btn svg { width: 20px; height: 20px; }
+.mcp-note { font-size: .9375rem; color: var(--muted); margin: 1rem 0 0; }
+.mcp-note pre { margin: .5rem 0 0; background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: 8px; padding: .75rem 1rem; font: 500 .8125rem/1.5 var(--mono); overflow-x: auto; }
+
+/* cards */
+.cards { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.card { background: var(--card); border: 2px solid var(--line); border-radius: 12px; padding: 1.5rem; box-shadow: var(--shadow); }
+.card p { margin: 0; color: var(--muted); }
+.card .num { font: 900 3rem/1 var(--sans); color: var(--hot); letter-spacing: -.05em; display: block; margin-bottom: .75rem; }
+
+/* features */
+.features { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.features li { display: grid; grid-template-columns: minmax(0, 15rem) 1fr; gap: 1rem 2rem; align-items: baseline; background: var(--card); border: 2px solid var(--line); border-radius: 10px; padding: 1.1rem 1.4rem; }
+.features code { font-weight: 700; font-size: 1.05rem; color: var(--hot); background: none; border: 0; padding: 0; }
+.features p { margin: 0; color: var(--muted); }
+.features .sig { display: block; font-size: .8125rem; color: var(--muted); font-weight: 500; margin-top: .25rem; word-break: break-word; }
+@media (max-width: 40rem) { .features li { grid-template-columns: 1fr; gap: .5rem; } }
+
+/* real run */
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; background: var(--code-bg); border: 2px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); }
+.shot figcaption { font-size: .9375rem; color: var(--muted); margin-top: 1rem; }
+.shot figcaption strong { color: var(--ink); }
+
+/* not */
+.not { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.not li { padding: 1.25rem 1.4rem; border: 2px dashed var(--line); border-radius: 10px; }
+.not strong { display: block; font-size: 1.125rem; margin-bottom: .25rem; }
+.not span { color: var(--muted); }
+
+footer { border-top: 2px solid var(--line); padding: 2rem 0 3rem; font-size: .9375rem; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+footer p { margin: 0; color: var(--muted); }
+.rules { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: 2rem; }
+.rules div { border-left: 4px solid var(--hot); padding-left: 1rem; }
+.rules p { margin: .25rem 0 0; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+
+/* skills */
+.skills { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); }
+.skills .card { display: flex; flex-direction: column; gap: .75rem; }
+.skills img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; border: 2px solid var(--line); border-radius: 8px; }
+.skills h3 code { font-size: 1.05rem; color: var(--hot); }
+.skills .links { margin-top: auto; font-weight: 700; color: var(--ink); }
+.skills .links a { text-underline-offset: 3px; }
+.vault { aspect-ratio: 16 / 9; display: flex; flex-direction: column; justify-content: center; gap: .45rem; padding: 1rem 1.1rem; background: var(--code-bg); color: var(--code-ink); border: 2px solid var(--line); border-radius: 8px; font: 500 .8125rem/1.35 var(--mono); overflow: hidden; }
+.vault span { color: #a89c8c; }
+.vault b { font-weight: 600; color: #ff8a5c; }
+.vault i { font-style: normal; color: #45d98a; }
+/* demo */
+.demo { display: grid; gap: 2rem; grid-template-columns: 1fr; align-items: center; }
+@media (min-width: 52rem) { .demo { grid-template-columns: minmax(16rem, 22rem) 1fr; } .demo .rules { margin-top: 0; } }
+.phone { display: block; width: 100%; max-width: 22rem; margin: 0 auto; border: 3px solid var(--line); border-radius: 28px; overflow: hidden; box-shadow: var(--shadow); background: var(--card); transition: transform .12s; }
+.phone:hover { transform: translate(-2px, -2px); }
+.phone img { display: block; width: 100%; height: auto; }
+@media (prefers-reduced-motion: reduce) { .phone { transition: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap">
+  <nav class="top" aria-label="Main">
+    <a class="logo" href="#top" aria-label="claude-skills home">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="6" fill="currentColor"/><rect x="6" y="6.5" width="16" height="4" rx="1.5" style="fill:var(--hot)"/><rect x="6" y="12" width="16" height="4" rx="1.5" style="fill:var(--bg)"/><rect x="6" y="17.5" width="10" height="4" rx="1.5" style="fill:var(--bg)"/></svg>
+      claude-skills
+    </a>
+    <ul>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#travel">Live demo</a></li>
+      <li><a href="#how">How they're made</a></li>
+      <li><a href="https://github.com/abcSTARK/claude-skills">GitHub</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="kicker">Open source · Claude Code plugins · MIT</span>
+      <h1><span>Solve it once.</span><span class="hot">Skill it.</span><span class="cool">Reuse it.</span></h1>
+      <div class="hero-grid">
+        <div>
+          <p class="pitch">Claude Code skills that started as real problems, not hypotheticals.</p>
+          <p class="lede">Each one began as a long session fixing something real: a group trip, a product launch, a disaster of a Downloads folder. Then the lessons got written down so the next run gets it right the first time.</p>
+          <div class="cta">
+            <a class="btn primary" href="https://github.com/abcSTARK/claude-skills">
+              <svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              Star on GitHub
+            </a>
+            <a class="btn ghost" href="travel/">Open the live trip demo</a>
+          </div>
+        </div>
+        <div>
+          <div class="term" role="group" aria-label="Install in Claude Code">
+            <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><b>claude code</b></div>
+<pre><code><span class="c"># 1. add the marketplace, once</span>
+<span class="p">&gt;</span> /plugin marketplace add abcSTARK/claude-skills
+<span class="c"># 2. install the ones you want</span>
+<span class="p">&gt;</span> /plugin install travel-itinerary-builder@claude-skills
+<span class="p">&gt;</span> /plugin install launch-kit@claude-skills
+<span class="p">&gt;</span> /plugin install secure-file-organizer@claude-skills
+<span class="c"># 3. just ask</span>
+<span class="p">&gt;</span> plan our Lisbon trip from these bookings</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <span class="kicker">The skills</span>
+      <h2 id="skills-h">Three so far.</h2>
+      <p class="lede">Every one ships with its scripts, references and evals. Install one, or all three.</p>
+      <ul class="skills">
+        <li class="card">
+          <img src="travel-itinerary-builder-preview.jpg" width="1846" height="980" alt="The live trip guide on a phone, page 1 of the PDF summary with the route map, and a day page" loading="lazy">
+          <h3><code>travel-itinerary-builder</code></h3>
+          <p>Bookings and a wish-list in; out comes a phone-first trip guide with a real-coastline route map, Now/Next, day plans and vetted food picks, plus a PDF and WhatsApp-ready PNGs. Every place is checked for hours and ratings first.</p>
+          <p class="links"><a href="travel/">Live demo</a> · <a href="travel/summary.pdf">Sample PDF</a> · <a href="https://github.com/abcSTARK/claude-skills/tree/master/plugins/travel-itinerary-builder">Source</a></p>
+        </li>
+        <li class="card">
+          <img src="launch-kit-preview.jpg" width="1846" height="770" alt="The Flockboard landing page on desktop and phone, its og:image, square post and avatar" loading="lazy">
+          <h3><code>launch-kit</code></h3>
+          <p>Turns a working project into a launch: this kind of landing page, social cards in eight sizes from one source, demo GIFs and MP4s from the real thing, a professional repo and launch copy where every claim names its run. This page was made with it.</p>
+          <p class="links"><a href="https://flockboard.github.io/flockboard/">A site made with it</a> · <a href="https://github.com/abcSTARK/claude-skills/tree/master/plugins/launch-kit">Source</a></p>
+        </li>
+        <li class="card">
+          <div class="vault" aria-hidden="true"><span>Downloads/</span><b>scan.1230606.pdf → Vault/IDs/</b><b>Unknown-3.pdf → Vault/Education/</b><i>Setup (1).dmg · checksum match · removed</i><i>Setup.dmg · kept</i></div>
+          <h3><code>secure-file-organizer</code></h3>
+          <p>Sorts a messy folder by what files actually are. It opens ambiguous files to find IDs and transcripts hiding behind names like <code>Unknown-3.pdf</code> and moves them into a macOS encrypted vault. It only deletes duplicates with a matching checksum.</p>
+          <p class="links"><a href="https://github.com/abcSTARK/claude-skills/tree/master/plugins/secure-file-organizer">Source</a></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="travel" aria-labelledby="travel-h">
+    <div class="wrap">
+      <span class="kicker">Live demo · no install</span>
+      <h2 id="travel-h">Open a trip on your phone.</h2>
+      <p class="lede">An 8-day, five-friend, four-base trip around Phuket, Krabi and Phi Phi, generated by <code>travel-itinerary-builder</code> from one <code>trip.json</code>. It's the example that ships with the skill. Try Explore, the day tabs and the SOS button.</p>
+      <div class="demo">
+        <a class="phone" href="travel/" aria-label="Open the live trip guide"><img src="travel-phone.png" width="390" height="844" alt="The trip guide on a phone: title, route map with numbered stops and ferry legs, and the bottom tab bar"></a>
+        <div>
+          <div class="rules">
+            <div><h3>Verified, not recalled</h3><p>Every place on your list is checked for hours on that weekday and its rating. Anything closed gets flagged or replaced.</p></div>
+            <div><h3>One file, three outputs</h3><p>The live page, the A4 PDF and the PNGs all come from the same data, so a fix lands everywhere.</p></div>
+            <div><h3>Built for the street</h3><p>Readable in the sun, Now/Next during the trip, tap-to-map links, emergency numbers one tap away.</p></div>
+          </div>
+          <div class="cta">
+            <a class="btn primary" href="travel/">Open the live guide</a>
+            <a class="btn ghost" href="travel/summary.pdf">Download the PDF</a>
+          </div>
+          <p class="fine">Traveller names in the demo are placeholders. Hours, prices and rules were researched for November 2026 and can change.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <span class="kicker">How they're made</span>
+      <h2 id="how-h">Field-tested first.</h2>
+      <div class="cards">
+        <div class="card"><span class="num" aria-hidden="true">01</span><h3>Solve it for real</h3><p>A long session on a real problem, with real feedback. Nothing gets written speculatively.</p></div>
+        <div class="card"><span class="num" aria-hidden="true">02</span><h3>Write down the scars</h3><p>Each "watch out for X" exists because X happened and cost time to debug.</p></div>
+        <div class="card"><span class="num" aria-hidden="true">03</span><h3>Script what repeats</h3><p>Anything deterministic becomes a bundled script, so the model doesn't improvise it every time.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>claude-skills is open source under the <a href="https://github.com/abcSTARK/claude-skills/blob/master/LICENSE">MIT</a> license. Built by <a href="https://github.com/abcSTARK">abcSTARK</a>.</p>
+    <p><a href="https://github.com/abcSTARK/claude-skills">github.com/abcSTARK/claude-skills</a></p>
+  </div>
+</footer>
+</body>
+</html>

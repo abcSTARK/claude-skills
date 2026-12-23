@@ -104,7 +104,7 @@ node "$KIT/scripts/shoot.mjs" <demo page or url> social/demo.mp4 --width 1080 --
 node "$KIT/scripts/shoot.mjs" site/index.html social/site-tour.mp4 --scroll --seconds 12 --width 1280 --height 800
 ```
 
-Budgets: README/site GIF under ~8 MB (GitHub shows up to 10 MB; smaller loads faster — cut `--fps` to 10 or the size before cutting length); social MP4 under 20 s with the point made in the first 3. If the page has its own replay/timeline, drive it deterministically with `--eval` rather than hoping real time lines up.
+Budgets: README/site GIF under ~8 MB (GitHub shows up to 10 MB; smaller loads faster — cut `--fps` to 10 or the size before cutting length); social MP4 under 20 s with the point made in the first 3. Capture at 2× is slower than real time, so animations in the recording run fast. For anything timed, give the page a `window.__shootSeek(ms)` function that sets its state for time `ms`: `shoot.mjs` then calls it before every frame and the timing is exact. For a promo video, build a small page at the target aspect (e.g. 540×675 CSS px with `--scale 2` = 1080×1350) with the headline, the real product in an iframe or screenshot, and an end card with the install line and URL; serve it over `http://` (e.g. `python3 -m http.server`) if it scrolls an iframe.
 
 ### 7. Polish the repo
 

@@ -2,6 +2,8 @@
 <img src="assets/banner.svg" alt="claude-skills — every skill here started as a real problem, solved end-to-end, then generalized" width="100%"/>
 </div>
 
+**Website and live demo: [abcstark.github.io/claude-skills](https://abcstark.github.io/claude-skills/)** · try the [trip guide on your phone](https://abcstark.github.io/claude-skills/travel/), no install needed.
+
 Every skill in this repo started as an actual multi-hour session solving a real problem, then got generalized into something reusable. Nothing here was written speculatively; if a skill says "watch out for X," it's because X actually happened and cost someone time to debug.
 
 ---
@@ -82,7 +84,7 @@ A group trip plan usually lives in five places: a spreadsheet, a WhatsApp thread
 
 > "Five of us are doing Phuket, Krabi and Phi Phi from the 17th. Flights and hotels are booked, one friend lands at 8 pm on day one and it's his birthday on the 21st. Here's our YouTube list. Make something I can open on my phone during the trip, and a PDF for the group chat."
 
-Try the bundled example (needs `pip install playwright pypdf` for the PDF/PNG step):
+[Open the live demo](https://abcstark.github.io/claude-skills/travel/) built from this example, or build it yourself (needs `pip install playwright pypdf` for the PDF/PNG step):
 
 ```
 cd plugins/travel-itinerary-builder/skills/travel-itinerary-builder

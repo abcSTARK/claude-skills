@@ -15,13 +15,15 @@
 // Options:
 //   --preset P    og | github | x | square | portrait | x-banner | linkedin-banner | avatar | all
 //   --width N --height N   viewport in CSS px (default 1200x750, or the preset's size)
-//   --scale N     device pixel ratio for PNGs (default 2 for presets, else 1)
+//   --scale N     device pixel ratio (PNGs default 2 for presets, else 1; GIF/MP4 default 1 — use 2 for sharp phone video)
 //   --full        PNG of the whole page height, not just the viewport
 //   --seconds N   GIF/MP4 length (default 6)
 //   --fps N       GIF/MP4 frame rate (default 12 for GIF, 30 for MP4)
 //   --scroll      scroll from top to bottom over the recording
 //   --wait N      seconds to wait after load before capturing (default 1)
 //   --theme T     light | dark: emulated prefers-color-scheme (default: light)
+//   Deterministic recording: if the page defines window.__shootSeek(ms), it is called before every frame with
+//   the frame's time, so animation timing in the GIF/MP4 is exact however slow the capture is.
 //   --eval JS     run this JavaScript in the page after load (click a tab, start a demo, ...)
 //   --check       no output file: audit the page at phone and desktop width (leftover {{PLACEHOLDERS}},
 //                 horizontal overflow, images without alt, text under 12px, tap targets under 24px,
@@ -143,7 +145,7 @@ try {
   for (const job of jobs) {
     const kind = job.check ? ".png" : extname(job.out).toLowerCase();
     const still = kind === ".png" || kind === ".jpg" || kind === ".jpeg";
-    await cdp("Emulation.setDeviceMetricsOverride", { width: job.w, height: job.h, deviceScaleFactor: still ? SCALE : 1, mobile: job.w < 600 });
+    await cdp("Emulation.setDeviceMetricsOverride", { width: job.w, height: job.h, deviceScaleFactor: still ? SCALE : +opt("scale", 1), mobile: job.w < 600 });
     const loaded = once("Page.loadEventFired");
     await cdp("Page.navigate", { url });
     await loaded;
@@ -174,8 +176,12 @@ try {
     const fps = +opt("fps", kind === ".gif" ? 12 : 30), n = Math.ceil(SECONDS * fps), step = 1000 / fps;
     const maxScroll = has("scroll") ? await js("document.documentElement.scrollHeight - innerHeight") : 0;
     const frames = mkdtempSync(join(tmp, "f-"));
+    // A page that defines window.__shootSeek(ms) is driven frame by frame (exact timing however slow the capture);
+    // otherwise frames are taken in real time.
+    const seekable = await js("typeof window.__shootSeek === 'function'");
     for (let i = 0; i < n; i++) {
       const started = Date.now();
+      if (seekable) await js(`Promise.resolve(window.__shootSeek(${Math.round(i * step)})).then(() => new Promise((r) => requestAnimationFrame(() => r(true))))`);
       if (maxScroll > 0) {
         const p = Math.min(1, i / (n * 0.85)); // ease in-out, then hold at the bottom for the last 15%
         await js(`scrollTo(0, ${Math.round(maxScroll * (p < .5 ? 2 * p * p : 1 - (-2 * p + 2) ** 2 / 2))})`);
@@ -183,7 +189,7 @@ try {
       const shot = (await cdp("Page.captureScreenshot", { format: "png" })).data;
       writeFileSync(join(frames, `f${String(i).padStart(5, "0")}.png`), Buffer.from(shot, "base64"));
       // ponytail: real-time pacing per frame; switch to virtual time if animations look jerky on slow machines
-      await sleep(Math.max(0, step - (Date.now() - started)));
+      if (!seekable) await sleep(Math.max(0, step - (Date.now() - started)));
     }
     const inArgs = ["-y", "-loglevel", "error", "-framerate", String(fps), "-i", join(frames, "f%05d.png")];
     execFileSync(FFMPEG, kind === ".gif"
