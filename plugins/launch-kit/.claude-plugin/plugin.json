@@ -1,7 +1,7 @@
 {
   "name": "launch-kit",
   "description": "Turns a working project into a launch: a bold one-page landing site with GitHub Pages deploy, social cards in every size from one HTML source, demo GIFs and MP4s recorded from a real page, a professional repo (README hero, CI, release, templates, policies) and honest launch copy.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "abcSTARK",
     "url": "https://github.com/abcSTARK"

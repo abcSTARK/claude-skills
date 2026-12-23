@@ -9,7 +9,7 @@ This skill takes a project that works and makes it look and read like a product 
 
 What you produce, all from plain files with no framework and no build step:
 
-1. **A landing page** — `site/index.html`, one file, neo-brutalist (ink borders, hard shadows, grid paper, huge uppercase headline), light and dark, phone-first, deployed to GitHub Pages on every push.
+1. **A landing page** — `site/index.html`, one file, light and dark, phone-first, deployed to GitHub Pages on every push. Its look comes from a theme: 5 styles (brutal, editorial, soft, terminal, swiss) × any palette, so no two launches look alike.
 2. **Social cards** — one `og-card.html` rendered to eight sizes (og:image, GitHub social preview, X, square, portrait, two banners, avatar).
 3. **Demo media** — a GIF for the README/site and an MP4 for X/LinkedIn, recorded from a real page, not mocked.
 4. **A professional repo** — README with a centered hero, badges and GIF; CI, release and Pages workflows; Dependabot; issue and PR templates; SECURITY, CONTRIBUTING, CODE_OF_CONDUCT; topics and description.
@@ -22,11 +22,12 @@ The bundled files:
 | `templates/site/index.html` | Landing page with `{{PLACEHOLDERS}}` and `<!-- EDIT -->` notes |
 | `templates/og-card.html` | One card that lays itself out for every social size |
 | `templates/repo/` | `.github/` (workflows, Dependabot, templates), SECURITY, CONTRIBUTING, CODE_OF_CONDUCT, `.gitattributes` |
+| `scripts/theme.mjs` | Theme generator: 8 presets, `random --seed N`, or one brand colour; contrast-checked light + dark palettes plus shape and type tokens, written into the page and the card with `--apply` |
 | `scripts/shoot.mjs` | Page → PNG / GIF / MP4, social presets, and `--check` (the launch audit). Needs Node ≥ 22, Chrome, ffmpeg for GIF/MP4 |
-| `references/design-system.md` | Tokens, components, accessibility rules, how to rebrand |
+| `references/design-system.md` | Theme tokens and styles, components, accessibility rules |
 | `references/launch-playbook.md` | README shape, copy formulas, voice, channels, launch day, honesty rules |
 
-Set `KIT` to this skill's directory and run the script as `node "$KIT/scripts/shoot.mjs" ...`.
+Set `KIT` to this skill's directory and run the scripts as `node "$KIT/scripts/<name>.mjs" ...`.
 
 ## Workflow
 
@@ -36,7 +37,7 @@ Read the project before asking anything: README, package manifest, the install c
 
 - **Name and the one-line promise** (who it's for, what changes for them).
 - **Voice**: loud (streamer energy, all-caps hero, jokes in the README) or plain (calm, technical). Loud on the surface still means plain in docs and anything a machine reads — see the playbook.
-- **Accent colours**: keep the kit's orange + cobalt, or give one brand colour (you derive the rest).
+- **Look**: a brand colour if they have one, and a feel (bold/loud, editorial/calm, soft/friendly, terminal/hacker, swiss/clean). If they have no preference, don't ask in the abstract — show them (step 4).
 - **Proof**: is there a real run, screenshot, benchmark or user quote you can show? If not, plan to make one (step 3) before writing claims.
 - **Where it lives**: GitHub org/repo, Pages URL (`https://<owner>.github.io/<repo>/`) or a custom domain, package registry.
 
@@ -70,7 +71,17 @@ Keep the run's id or command so the caption can cite it.
 mkdir -p site && cp "$KIT/templates/site/index.html" site/index.html
 ```
 
-Replace every `{{PLACEHOLDER}}`, follow each `<!-- EDIT -->` note, delete sections the product doesn't need (never leave a placeholder section), and add product-specific sections using the existing components (`.card`, `.cards`, `.rules`, `.features`, `.term`, `.shot`, `.not`). Read `references/design-system.md` before changing styles or the palette; the rules there are why it looks good. Put `hero.gif` (step 6) and `og.png` (step 5) next to `index.html`.
+**Choose the look before filling content.** Never ship the template's default theme by accident, and never reuse the look of the user's other projects (check their other sites/repos if you know them) — every product should be recognisable on its own.
+
+```bash
+node "$KIT/scripts/theme.mjs" list                               # styles and presets
+node "$KIT/scripts/theme.mjs" "#16a34a" --style soft --apply site/index.html   # from a brand colour
+node "$KIT/scripts/theme.mjs" random --seed 42 --apply site/index.html          # something new
+```
+
+If the user has no strong preference, render the page in 3–4 different themes (different styles, not just different hues), put the screenshots side by side (`ffmpeg ... xstack`), open the image for them and ask which one with a short description of each. Recommend the one that fits the product's personality: dev infrastructure and tools that want energy → brutal or terminal; consumer and friendly → soft; serious, premium or writing-heavy → editorial; design-minded or minimal → swiss. Apply the choice to the page and the card with the same arguments. `theme.mjs` guarantees contrast; it can't judge fit — look at both modes.
+
+Replace every `{{PLACEHOLDER}}`, follow each `<!-- EDIT -->` note, delete sections the product doesn't need (never leave a placeholder section), and add product-specific sections using the existing components (`.card`, `.cards`, `.rules`, `.features`, `.term`, `.shot`, `.not`). Use theme tokens (`var(--r)`, `var(--bw)`, `var(--shadow)`, `var(--display)`, `var(--hot)`…) in any CSS you add, never raw colours or pixel radii, so a re-theme still works. Read `references/design-system.md` first. Put `hero.gif` (step 6) and `og.png` (step 5) next to `index.html`.
 
 Then audit and look at it:
 
@@ -88,6 +99,7 @@ Deploy: copy `templates/repo/.github/workflows/pages.yml`, then in the repo **Se
 
 ```bash
 cp "$KIT/templates/og-card.html" scripts/og-card.html     # fill the placeholders, same mark and hero as the site
+node "$KIT/scripts/theme.mjs" <same theme args> --apply scripts/og-card.html     # the card uses the dark palette
 node "$KIT/scripts/shoot.mjs" scripts/og-card.html social/ --preset all
 cp social/og.png site/og.png
 ```

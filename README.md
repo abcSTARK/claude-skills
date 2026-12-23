@@ -28,7 +28,7 @@ That's it — the skills are now available in any Claude Code session.
 | Skill | What it does |
 |---|---|
 | [`travel-itinerary-builder`](plugins/travel-itinerary-builder) | Plans a multi-day trip from your bookings and wish-list, verifies every place, and generates a phone-first live trip guide (illustrated route map from real coastline, Now/Next, day plans, options, vetted food and bars), a shareable A4 PDF with working links, and PNG pages for WhatsApp. |
-| [`launch-kit`](plugins/launch-kit) | Turns a working project into a launch: a bold one-page landing site (light/dark, phone-first, GitHub Pages deploy), social cards in eight sizes from one HTML source, demo GIFs and MP4s recorded from a real page, a professional repo (README hero, CI, release, templates, policies) and launch copy where every claim names the run behind it. |
+| [`launch-kit`](plugins/launch-kit) | Turns a working project into a launch: a one-page landing site in a theme of your choice (light/dark, phone-first, GitHub Pages deploy), social cards in eight sizes from one HTML source, demo GIFs and MP4s recorded from a real page, a professional repo (README hero, CI, release, templates, policies) and launch copy where every claim names the run behind it. |
 | [`secure-file-organizer`](plugins/secure-file-organizer) | Organizes a messy filesystem into a clean category structure, detects sensitive personal documents by reading file *content* (not just filenames), and routes them into a macOS encrypted vault it creates and maintains. Also handles deeper domain-specific splits (study material by subject, resumes by year, travel docs by trip). |
 
 More skills will land here over time — same bar: field-tested first, generalized second.
@@ -103,7 +103,7 @@ You built something that works. Now it needs a site, a README that sells it, an 
 
 ### What it does differently
 
-- **A design system with an opinion.** Warm paper, black ink, one hot and one cool accent, hard offset shadows, a huge uppercase headline. It survives screenshots and compression, and it works in light and dark from the same tokens. A rebrand recipe derives the palette from one brand colour with contrast checks.
+- **A different look every launch.** Five styles (brutal, editorial, soft, terminal, swiss) times any palette: pick a preset, roll `theme.mjs random`, or derive everything from one brand colour. Every palette is contrast-checked in light and dark, and the skill shows you 3–4 options on your real content before you pick.
 - **One card, eight sizes.** `og-card.html` lays itself out for og:image, the GitHub social preview, X, square, portrait, both banners and the avatar; `shoot.mjs --preset all` renders them all at 2×.
 - **Real proof, not mock-ups.** Demo media is recorded from the real page or run with a zero-dependency headless-Chrome recorder (PNG, GIF, MP4, scroll-through). Illustrations are labelled, and captions say only what that run showed.
 - **Checks its own work.** `shoot.mjs --check` audits the page at phone and desktop widths: leftover placeholders, sideways scroll, missing alt text, text under 12 px, small tap targets, relative og:image URLs, JS errors.
@@ -117,6 +117,7 @@ Try the tools on their own (needs Node ≥ 22 and Chrome; ffmpeg for GIF/MP4):
 
 ```
 cd plugins/launch-kit/skills/launch-kit
+node scripts/theme.mjs list
 node scripts/shoot.mjs templates/og-card.html /tmp/cards/ --preset all
 node scripts/shoot.mjs https://flockboard.github.io/flockboard/ --check
 ```
@@ -144,6 +145,7 @@ claude-skills/
     │   ├── .claude-plugin/plugin.json
     │   └── skills/launch-kit/
     │       ├── SKILL.md                      # workflow, copy rules, lessons from a real launch
+    │       ├── scripts/theme.mjs             # styles x palettes, contrast-checked, light + dark
     │       ├── scripts/shoot.mjs             # page -> PNG/GIF/MP4, social presets, --check audit
     │       ├── templates/                    # landing page, og card, repo files (.github, policies)
     │       ├── references/                   # design system, launch playbook
