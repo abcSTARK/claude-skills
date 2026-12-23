@@ -1,0 +1,4 @@
+# Keep the language bar on GitHub honest: the site and docs are not the product's code.
+site/** linguist-documentation
+docs/** linguist-documentation
+scripts/og-card.html linguist-documentation

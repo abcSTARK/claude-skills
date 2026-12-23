@@ -1,0 +1,67 @@
+<!doctype html>
+<!-- One card that lays itself out for every social size. Render all of them:
+       node scripts/shoot.mjs og-card.html social/ --preset all
+     Wide cards (og, github, x) get logo + 3-line headline + tagline; banners drop the tagline;
+     square/portrait stack bigger; avatar shows only the mark. Same colors as the site's dark theme. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{NAME}} card</title>
+<style>
+:root {
+  --bg: #120f0c; --ink: #f3ece0; --muted: #b3a797; --hot: #ff6b3d; --cobalt: #8ea4ff; --done: #45d98a;
+  --sans: system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif; --mono: ui-monospace, "SF Mono", Menlo, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100vw; height: 100vh; overflow: hidden; }
+body {
+  background-color: var(--bg);
+  background-image: linear-gradient(rgba(243,237,226,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(243,237,226,.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--ink); font-family: var(--sans);
+  padding: 9vh 6vw; display: flex; flex-direction: column; justify-content: space-between;
+  border-bottom: 2.2vh solid var(--hot);
+}
+.logo { display: flex; align-items: center; gap: 1.4vw; font: 900 7vh/1 var(--sans); letter-spacing: -.04em; }
+.logo svg { width: 8.3vh; height: 8.3vh; flex: none; }
+.logo span { margin-left: auto; font: 700 3.2vh/1 var(--mono); letter-spacing: .12em; color: var(--muted); text-transform: uppercase; }
+h1 { margin: 0; font-size: 16.5vh; font-weight: 900; text-transform: uppercase; letter-spacing: -.055em; line-height: .9; }
+h1 b { display: block; }
+h1 .hot { color: var(--hot); }
+h1 .cool { color: var(--cobalt); }
+p { margin: 0; font-size: 5.4vh; font-weight: 700; letter-spacing: -.02em; }
+p em { font-style: normal; color: var(--done); }
+.mark { display: none; }
+
+/* banners (3:1 and wider): one row, no tagline */
+@media (min-aspect-ratio: 5/2) {
+  body { flex-direction: row; align-items: center; padding: 0 5vw; border-bottom-width: 3vh; }
+  .logo { font-size: 14vh; } .logo svg { width: 16vh; height: 16vh; } .logo span, p { display: none; }
+  h1 { font-size: 20vh; text-align: right; }
+}
+/* square and portrait: stack, scale on width */
+@media (max-aspect-ratio: 1/1) {
+  body { padding: 8vw 7vw; border-bottom-width: 2.2vw; }
+  .logo { font-size: 6vw; gap: 2vw; } .logo svg { width: 7.5vw; height: 7.5vw; } .logo span { display: none; }
+  h1 { font-size: 15vw; } p { font-size: 5.6vw; }
+}
+/* avatar (small square): only the mark */
+@media (max-width: 600px) and (aspect-ratio: 1/1) {
+  body { padding: 0; border: 0; align-items: center; justify-content: center; }
+  body > :not(.mark) { display: none !important; } .mark { display: block; width: 78vw; height: 78vw; }
+}
+</style>
+</head>
+<body>
+<!-- EDIT: same mark as the site, with hard-coded colors (no CSS variables inside the SVG fills here is fine too). -->
+<div class="logo">
+  <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="6" fill="#f3ece0"/><rect x="7" y="7" width="14" height="14" rx="2.5" fill="#ff6b3d"/></svg>
+  {{NAME}}
+  <span>{{CARD_KICKER}}</span>
+</div>
+<h1><b>{{HERO_LINE_1}}</b><b class="hot">{{HERO_LINE_2}}</b><b class="cool">{{HERO_LINE_3}}</b></h1>
+<p>{{PITCH_PLAIN}} <em>{{PITCH_PUNCH}}</em></p>
+<svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="6" fill="#f3ece0"/><rect x="7" y="7" width="14" height="14" rx="2.5" fill="#ff6b3d"/></svg>
+</body>
+</html>
