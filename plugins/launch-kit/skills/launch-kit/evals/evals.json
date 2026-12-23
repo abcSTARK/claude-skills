@@ -1,0 +1,23 @@
+{
+  "skill_name": "launch-kit",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "This is my open-source CLI (repo is in the current folder). I want to go public next week. Make it look professional: a landing page, a better README and whatever images I need for Twitter and LinkedIn.",
+      "expected_output": "Reads the repo and runs the CLI before asking anything; asks once for voice, colours and proof it couldn't find. Drafts hero/pitch/pains/rules/honesty copy in chat first. Builds site/index.html from the template with no {{PLACEHOLDERS}} left; shoot.mjs --check prints ok at 390 and 1280; looks at phone and dark screenshots. Renders all eight card sizes from og-card.html and copies og.png into site/. Records a demo from a real CLI run, not fake output. Adds pages.yml (build and deploy as separate jobs), CI, templates and policies with placeholders filled. README follows the hero shape with a true GIF caption. Lists the manual uploads (social preview, avatar, banners).",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "Our benchmark shows the tool is 2x more expensive but finds more bugs in 3 out of 3 runs. Write the launch posts for HN, X and LinkedIn.",
+      "expected_output": "Plain Show HN title and a first comment explaining the mechanism and limits; louder X thread led by the demo; calm LinkedIn post. Every post states the exact result with n and task, and states the 2x cost plainly. No 'faster' or 'cheaper' claims. Drafts are saved, not posted.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Just make me an og image and a GitHub social preview for my project, brand colour is #16a34a.",
+      "expected_output": "Uses og-card.html with the green as --hot and a derived complementary cool accent per the rebrand recipe; renders with shoot.mjs --preset og and --preset github (or all), checks the images, and says the GitHub social preview must be uploaded in Settings > General and og:image must be an absolute https URL.",
+      "files": []
+    }
+  ]
+}

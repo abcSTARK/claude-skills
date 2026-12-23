@@ -22,6 +22,14 @@
       "version": "1.0.0",
       "category": "productivity",
       "tags": ["travel", "itinerary", "trip-planning", "html", "pdf", "maps"]
+    },
+    {
+      "name": "launch-kit",
+      "description": "Turns a working project into a launch: a bold landing site with GitHub Pages deploy, social cards in every size, demo GIFs/MP4s recorded from a real page, a professional repo and honest launch copy.",
+      "source": "./plugins/launch-kit",
+      "version": "1.0.0",
+      "category": "development",
+      "tags": ["launch", "landing-page", "github-pages", "social-cards", "readme", "marketing", "open-source"]
     }
   ]
 }

@@ -14,6 +14,7 @@ This repo is a Claude Code plugin marketplace. Add it once, then install whichev
 /plugin marketplace add abcSTARK/claude-skills
 /plugin install secure-file-organizer@claude-skills
 /plugin install travel-itinerary-builder@claude-skills
+/plugin install launch-kit@claude-skills
 ```
 
 That's it — the skills are now available in any Claude Code session.
@@ -25,6 +26,7 @@ That's it — the skills are now available in any Claude Code session.
 | Skill | What it does |
 |---|---|
 | [`travel-itinerary-builder`](plugins/travel-itinerary-builder) | Plans a multi-day trip from your bookings and wish-list, verifies every place, and generates a phone-first live trip guide (illustrated route map from real coastline, Now/Next, day plans, options, vetted food and bars), a shareable A4 PDF with working links, and PNG pages for WhatsApp. |
+| [`launch-kit`](plugins/launch-kit) | Turns a working project into a launch: a bold one-page landing site (light/dark, phone-first, GitHub Pages deploy), social cards in eight sizes from one HTML source, demo GIFs and MP4s recorded from a real page, a professional repo (README hero, CI, release, templates, policies) and launch copy where every claim names the run behind it. |
 | [`secure-file-organizer`](plugins/secure-file-organizer) | Organizes a messy filesystem into a clean category structure, detects sensitive personal documents by reading file *content* (not just filenames), and routes them into a macOS encrypted vault it creates and maintains. Also handles deeper domain-specific splits (study material by subject, resumes by year, travel docs by trip). |
 
 More skills will land here over time — same bar: field-tested first, generalized second.
@@ -89,6 +91,36 @@ python3 scripts/itinerary_kit.py all examples/andaman-trip.json --out /tmp/andam
 
 ---
 
+## launch-kit, in more detail
+
+<img src="assets/launch-kit-preview.jpg" alt="The Flockboard landing page on desktop and phone, its og:image, square post and avatar: the launch that launch-kit was distilled from" width="100%"/>
+
+### The problem it solves
+
+You built something that works. Now it needs a site, a README that sells it, an og:image so links don't look broken, a demo GIF, CI badges, issue templates, a security policy and launch posts. Each of those is an afternoon of fiddling, and the result usually looks like every other generated landing page: purple gradient, soft shadows, "Supercharge your workflow".
+
+### What it does differently
+
+- **A design system with an opinion.** Warm paper, black ink, one hot and one cool accent, hard offset shadows, a huge uppercase headline. It survives screenshots and compression, and it works in light and dark from the same tokens. A rebrand recipe derives the palette from one brand colour with contrast checks.
+- **One card, eight sizes.** `og-card.html` lays itself out for og:image, the GitHub social preview, X, square, portrait, both banners and the avatar; `shoot.mjs --preset all` renders them all at 2×.
+- **Real proof, not mock-ups.** Demo media is recorded from the real page or run with a zero-dependency headless-Chrome recorder (PNG, GIF, MP4, scroll-through). Illustrations are labelled, and captions say only what that run showed.
+- **Checks its own work.** `shoot.mjs --check` audits the page at phone and desktop widths: leftover placeholders, sideways scroll, missing alt text, text under 12 px, small tap targets, relative og:image URLs, JS errors.
+- **Lessons from a real launch.** It was distilled from launching [Flockboard](https://github.com/flockboard/flockboard) (site, npm, plugin, social kit, LinkedIn video). Pages failing on private repos, upload and deploy racing, npm trusted-publishing traps, and a caption that had to go from 10/10 to 9/10 after a grader fix are all written into the skill.
+
+### Example
+
+> "This is my open-source CLI. We go public next week — make it look professional: landing page, a better README and whatever images I need for X and LinkedIn."
+
+Try the tools on their own (needs Node ≥ 22 and Chrome; ffmpeg for GIF/MP4):
+
+```
+cd plugins/launch-kit/skills/launch-kit
+node scripts/shoot.mjs templates/og-card.html /tmp/cards/ --preset all
+node scripts/shoot.mjs https://flockboard.github.io/flockboard/ --check
+```
+
+---
+
 ## Repo structure
 
 ```
@@ -105,6 +137,14 @@ claude-skills/
     │       │   └── fetch_coastline.py        # clips real coastline for the route map
     │       ├── references/trip-schema.md     # every trip.json field
     │       ├── examples/                     # a complete 8-day trip + its coastline
+    │       └── evals/evals.json
+    ├── launch-kit/
+    │   ├── .claude-plugin/plugin.json
+    │   └── skills/launch-kit/
+    │       ├── SKILL.md                      # workflow, copy rules, lessons from a real launch
+    │       ├── scripts/shoot.mjs             # page -> PNG/GIF/MP4, social presets, --check audit
+    │       ├── templates/                    # landing page, og card, repo files (.github, policies)
+    │       ├── references/                   # design system, launch playbook
     │       └── evals/evals.json
     └── secure-file-organizer/
         ├── .claude-plugin/

@@ -1,0 +1,50 @@
+# Publishes `{{PACKAGE}}` to npm and creates a GitHub release when a `v*` tag is pushed.
+#
+# Uses npm trusted publishing (OIDC): no npm token is stored anywhere.
+# One-time setup on npmjs.com: package {{PACKAGE}} > Settings > Trusted publishing >
+# GitHub Actions, organization "{{OWNER}}", repository "{{REPO}}", workflow "release.yml".
+# Publish the first version by hand, then configure the trusted publisher (it needs the package to exist).
+# The tag must match {{PACKAGE_JSON}} "version" (e.g. v0.1.0).
+# If that version is already on npm, the publish step is skipped and only the GitHub release is made.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # create the GitHub release
+      id-token: write # npm trusted publishing (OIDC) + provenance
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24.x
+          cache: npm
+          # no registry-url: it writes a placeholder NODE_AUTH_TOKEN that overrides trusted publishing (OIDC)
+      - run: npm ci
+      - name: Check tag matches package version
+        run: |
+          v=$(node -p 'require("./{{PACKAGE_JSON}}").version')
+          [ "v$v" = "$GITHUB_REF_NAME" ] || { echo "tag $GITHUB_REF_NAME != package version v$v"; exit 1; }
+      - run: npm run build
+      - run: npm test
+      - name: Publish to npm (skipped if this version is already published)
+        run: |
+          npm install -g npm@latest # trusted publishing needs npm >= 11.5.1
+          v=$(node -p 'require("./{{PACKAGE_JSON}}").version')
+          if npm view "{{PACKAGE}}@$v" version >/dev/null 2>&1; then
+            echo "{{PACKAGE}}@$v is already on npm, skipping publish"
+          else
+            npm publish --access public # add -w <workspace> in a monorepo
+          fi
+      - name: Create GitHub release
+        run: gh release create "$GITHUB_REF_NAME" --verify-tag --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

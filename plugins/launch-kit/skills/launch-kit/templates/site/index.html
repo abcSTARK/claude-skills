@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{NAME}}: {{TAGLINE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="color-scheme" content="light dark">
+<!-- Social cards: og:image MUST be an absolute https URL, 1200x630. Render it with scripts/shoot.mjs from og-card.html. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{NAME}}">
+<meta property="og:title" content="{{NAME}}: {{TAGLINE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta property="og:image" content="{{SITE_URL}}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{OG_ALT}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{NAME}}: {{TAGLINE}}">
+<meta name="twitter:description" content="{{DESCRIPTION}}">
+<meta name="twitter:image" content="{{SITE_URL}}og.png">
+<!-- Template from the launch-kit skill. Theme: change --hot and --cobalt (both modes) per references/design-system.md. -->
+<style>
+:root {
+  --bg: #f3ede2;
+  --bg-grid: rgba(23, 19, 15, .06);
+  --card: #fffaf1;
+  --ink: #17130f;
+  --muted: #5c5247;
+  --line: #17130f;
+  --hot: #e8400c;
+  --hot-ink: #fff7ef;
+  --cobalt: #2347e0;
+  --done: #157a43;
+  --code-bg: #17130f;
+  --code-ink: #f3ede2;
+  --shadow: 5px 5px 0 var(--line);
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #120f0c;
+    --bg-grid: rgba(243, 237, 226, .05);
+    --card: #1d1915;
+    --ink: #f3ece0;
+    --muted: #b3a797;
+    --line: #f3ece0;
+    --hot: #ff6b3d;
+    --hot-ink: #1a0d05;
+    --cobalt: #8ea4ff;
+    --done: #45d98a;
+    --code-bg: #000;
+    --code-ink: #f3ece0;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--bg-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--bg-grid) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 var(--sans);
+}
+a { color: inherit; }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: var(--bg); padding: .5rem 1rem; z-index: 10; }
+.skip:focus { left: 8px; }
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 1rem; }
+section { padding: clamp(3rem, 8vw, 6rem) 0; }
+h1, h2, h3 { line-height: 1; letter-spacing: -.03em; margin: 0; }
+h2 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+h3 { font-size: 1.25rem; font-weight: 800; letter-spacing: -.01em; margin-bottom: .5rem; }
+.kicker {
+  display: inline-block;
+  font: 700 .8125rem/1 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: var(--hot);
+  margin-bottom: 1rem;
+}
+.lede { font-size: clamp(1.125rem, 2.4vw, 1.375rem); color: var(--muted); max-width: 40rem; margin: 0 0 2rem; }
+code { font-family: var(--mono); font-size: .9em; }
+p code, li code, td code { background: var(--card); border: 1px solid var(--bg-grid); padding: .05em .35em; border-radius: 4px; }
+
+/* nav */
+nav.top { display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 0; }
+.logo { font: 900 1.25rem/1 var(--sans); letter-spacing: -.04em; text-decoration: none; display: flex; align-items: center; gap: .5rem; }
+.logo svg { width: 28px; height: 28px; }
+nav.top ul { list-style: none; display: flex; gap: 1.25rem; margin: 0; padding: 0; font-weight: 600; font-size: .9375rem; }
+nav.top ul a { text-decoration: none; }
+nav.top ul a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+@media (max-width: 40rem) { nav.top ul li:not(:last-child) { display: none; } }
+
+/* hero */
+.hero { padding-top: clamp(2rem, 6vw, 4rem); }
+.hero h1 {
+  font-size: clamp(3rem, 12vw, 8.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -.055em;
+  line-height: .88;
+  margin-bottom: 1.5rem;
+}
+.hero h1 span { display: block; }
+.hero h1 .hot { color: var(--hot); }
+.hero h1 .cool { color: var(--cobalt); }
+.pitch { font-size: clamp(1.25rem, 3vw, 1.75rem); font-weight: 700; letter-spacing: -.02em; max-width: 36rem; margin: 0 0 2rem; line-height: 1.25; }
+.hero-grid > * { min-width: 0; }
+.hero-grid { display: grid; gap: 1.5rem; grid-template-columns: 1fr; align-items: start; }
+@media (min-width: 56rem) { .hero-grid { grid-template-columns: 1.2fr 1fr; } }
+.term {
+  background: var(--code-bg);
+  color: var(--code-ink);
+  border: 2px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.term-bar { display: flex; gap: 6px; padding: .6rem .8rem; border-bottom: 1px solid rgba(255,255,255,.12); font: 600 .75rem/1 var(--mono); color: #a89c8c; align-items: center; }
+.term-bar i { width: 10px; height: 10px; border-radius: 50%; background: #4a4038; display: inline-block; }
+.term-bar i:first-child { background: var(--hot); }
+.term-bar b { margin-left: auto; font-weight: 600; }
+.term pre { margin: 0; padding: 1rem 1.1rem 1.2rem; font: 500 .9rem/1.7 var(--mono); overflow-x: auto; }
+.term .c { color: #8f8476; }
+.term .p { color: #ff8a5c; }
+.cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.btn {
+  display: inline-flex; align-items: center; gap: .5rem;
+  padding: .8rem 1.25rem;
+  font: 800 1rem/1 var(--sans);
+  text-decoration: none;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 4px 4px 0 var(--line);
+  transition: transform .12s, box-shadow .12s;
+}
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--line); }
+.btn:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--line); }
+.btn.primary { background: var(--hot); color: var(--hot-ink); }
+.btn.ghost { background: var(--card); color: var(--ink); }
+.btn svg { width: 20px; height: 20px; }
+.mcp-note { font-size: .9375rem; color: var(--muted); margin: 1rem 0 0; }
+.mcp-note pre { margin: .5rem 0 0; background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: 8px; padding: .75rem 1rem; font: 500 .8125rem/1.5 var(--mono); overflow-x: auto; }
+
+/* cards */
+.cards { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.card { background: var(--card); border: 2px solid var(--line); border-radius: 12px; padding: 1.5rem; box-shadow: var(--shadow); }
+.card p { margin: 0; color: var(--muted); }
+.card .num { font: 900 3rem/1 var(--sans); color: var(--hot); letter-spacing: -.05em; display: block; margin-bottom: .75rem; }
+
+/* features */
+.features { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.features li { display: grid; grid-template-columns: minmax(0, 15rem) 1fr; gap: 1rem 2rem; align-items: baseline; background: var(--card); border: 2px solid var(--line); border-radius: 10px; padding: 1.1rem 1.4rem; }
+.features code { font-weight: 700; font-size: 1.05rem; color: var(--hot); background: none; border: 0; padding: 0; }
+.features p { margin: 0; color: var(--muted); }
+.features .sig { display: block; font-size: .8125rem; color: var(--muted); font-weight: 500; margin-top: .25rem; word-break: break-word; }
+@media (max-width: 40rem) { .features li { grid-template-columns: 1fr; gap: .5rem; } }
+
+/* real run */
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; background: var(--code-bg); border: 2px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); }
+.shot figcaption { font-size: .9375rem; color: var(--muted); margin-top: 1rem; }
+.shot figcaption strong { color: var(--ink); }
+
+/* not */
+.not { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.not li { padding: 1.25rem 1.4rem; border: 2px dashed var(--line); border-radius: 10px; }
+.not strong { display: block; font-size: 1.125rem; margin-bottom: .25rem; }
+.not span { color: var(--muted); }
+
+footer { border-top: 2px solid var(--line); padding: 2rem 0 3rem; font-size: .9375rem; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+footer p { margin: 0; color: var(--muted); }
+.rules { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: 2rem; }
+.rules div { border-left: 4px solid var(--hot); padding-left: 1rem; }
+.rules p { margin: .25rem 0 0; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap">
+  <nav class="top" aria-label="Main">
+    <a class="logo" href="#top" aria-label="{{NAME}} home">
+      <!-- EDIT: the product mark. Keep it a 28x28 inline SVG that uses currentColor / var(--hot) / var(--bg) so it follows the theme. -->
+      <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="6" fill="currentColor"/><rect x="7" y="7" width="14" height="14" rx="2.5" style="fill:var(--hot)"/></svg>
+      {{NAME}}
+    </a>
+    <ul>
+      <li><a href="#demo">Demo</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#not">When not to</a></li>
+      <li><a href="{{REPO_URL}}">GitHub</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- HERO: kicker = facts (license, form factor, version). h1 = three short loud lines. pitch = the plain one-sentence promise. lede = who it is for and where it runs. -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="kicker">{{KICKER}}</span>
+      <h1><span>{{HERO_LINE_1}}</span><span class="hot">{{HERO_LINE_2}}</span><span class="cool">{{HERO_LINE_3}}</span></h1>
+      <div class="hero-grid">
+        <div>
+          <p class="pitch">{{PITCH}}</p>
+          <p class="lede">{{LEDE}}</p>
+          <div class="cta">
+            <a class="btn primary" href="{{REPO_URL}}">
+              <svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              Star on GitHub
+            </a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
+        </div>
+        <div>
+          <!-- Install block: at most 4 commands, each with a short comment. Use the real commands, copied from the README. -->
+          <div class="term" role="group" aria-label="Install">
+            <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><b>{{TERMINAL_LABEL}}</b></div>
+<pre><code><span class="c"># 1. {{STEP_1_COMMENT}}</span>
+<span class="p">$</span> {{STEP_1_COMMAND}}
+<span class="c"># 2. {{STEP_2_COMMENT}}</span>
+<span class="p">$</span> {{STEP_2_COMMAND}}</code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROOF: a recording of a real run. The caption says exactly what the run shows, no more. Delete the section rather than ship a mock-up here. -->
+  <section id="demo" aria-labelledby="demo-h">
+    <div class="wrap">
+      <span class="kicker">Not a mock-up</span>
+      <h2 id="demo-h">{{DEMO_HEADLINE}}</h2>
+      <p class="lede">{{DEMO_LEDE}}</p>
+      <figure class="shot">
+        <img src="hero.gif" width="1600" height="1000" alt="{{DEMO_ALT}}" loading="lazy">
+        <figcaption>{{DEMO_CAPTION}}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="problem" aria-labelledby="problem-h">
+    <div class="wrap">
+      <span class="kicker">The problem</span>
+      <h2 id="problem-h">{{PROBLEM_HEADLINE}}</h2>
+      <p class="lede">{{PROBLEM_LEDE}}</p>
+      <div class="cards">
+        <div class="card"><span class="num" aria-hidden="true">01</span><h3>{{PAIN_1}}</h3><p>{{PAIN_1_TEXT}}</p></div>
+        <div class="card"><span class="num" aria-hidden="true">02</span><h3>{{PAIN_2}}</h3><p>{{PAIN_2_TEXT}}</p></div>
+        <div class="card"><span class="num" aria-hidden="true">03</span><h3>{{PAIN_3}}</h3><p>{{PAIN_3_TEXT}}</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW: one sentence of mechanism, then three rules. Add an inline SVG diagram in a .card if the mechanism needs a picture. -->
+  <section id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <span class="kicker">How it works</span>
+      <h2 id="how-h">{{HOW_HEADLINE}}</h2>
+      <p class="lede">{{HOW_LEDE}}</p>
+      <div class="rules">
+        <div><h3>{{RULE_1}}</h3><p>{{RULE_1_TEXT}}</p></div>
+        <div><h3>{{RULE_2}}</h3><p>{{RULE_2_TEXT}}</p></div>
+        <div><h3>{{RULE_3}}</h3><p>{{RULE_3_TEXT}}</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES: name (code style if it is a command/API) + signature line + one sentence. Copy items as needed. -->
+  <section id="features" aria-labelledby="features-h">
+    <div class="wrap">
+      <span class="kicker">{{FEATURES_KICKER}}</span>
+      <h2 id="features-h">{{FEATURES_HEADLINE}}</h2>
+      <ul class="features">
+        <li><div><code>{{FEATURE_1}}</code><span class="sig">{{FEATURE_1_SIG}}</span></div><p>{{FEATURE_1_TEXT}}</p></li>
+        <li><div><code>{{FEATURE_2}}</code><span class="sig">{{FEATURE_2_SIG}}</span></div><p>{{FEATURE_2_TEXT}}</p></li>
+        <li><div><code>{{FEATURE_3}}</code><span class="sig">{{FEATURE_3_SIG}}</span></div><p>{{FEATURE_3_TEXT}}</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- HONESTY: when the product is the wrong tool. This section earns trust; keep it. -->
+  <section id="not" aria-labelledby="not-h">
+    <div class="wrap">
+      <span class="kicker">Honesty corner</span>
+      <h2 id="not-h">When not to use it.</h2>
+      <ul class="not">
+        <li><strong>{{NOT_1}}</strong><span>{{NOT_1_TEXT}}</span></li>
+        <li><strong>{{NOT_2}}</strong><span>{{NOT_2_TEXT}}</span></li>
+        <li><strong>{{NOT_3}}</strong><span>{{NOT_3_TEXT}}</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>{{NAME}} is open source under the <a href="{{REPO_URL}}/blob/main/LICENSE">{{LICENSE}}</a> license.</p>
+    <p><a href="{{REPO_URL}}">{{REPO_URL_SHORT}}</a></p>
+  </div>
+</footer>
+</body>
+</html>

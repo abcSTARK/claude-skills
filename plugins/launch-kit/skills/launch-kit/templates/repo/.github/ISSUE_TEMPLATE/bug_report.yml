@@ -1,0 +1,32 @@
+name: Bug report
+description: Something in {{NAME}} is broken or behaves differently from the docs.
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: "{{NAME}} version"
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS and runtime
+      placeholder: macOS 15.2, Node 22.12 / Ubuntu 24.04, Python 3.12
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Paste error text verbatim.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      render: text
+    validations:
+      required: false
